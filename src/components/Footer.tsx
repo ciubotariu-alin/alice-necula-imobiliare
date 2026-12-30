@@ -16,7 +16,7 @@ export default function Footer() {
               <span className="brand-name">{site.name}</span>
             </div>
             <p style={{ maxWidth: 320 }}>
-              {site.role} specializat pe {site.tagline.toLowerCase()}. Reprezentare
+              {site.role} specializat pe {site.tagline.charAt(0).toLowerCase() + site.tagline.slice(1)}. Reprezentare
               exclusivă a vânzătorilor, cu un singur interes — al tău.
             </p>
             <div style={{ display: "flex", gap: 12, marginTop: 12 }}>

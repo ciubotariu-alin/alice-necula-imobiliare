@@ -27,7 +27,7 @@ export default function Header() {
                 <div className="has-dropdown" key={item.href}>
                   <Link
                     href={item.href}
-                    className={`navlink ${isActive(item.href) ? "active" : ""}`}
+                    className={`navlink ${item.children.some((c) => isActive(c.href)) ? "active" : ""}`}
                     onClick={() => setOpen(false)}
                   >
                     {item.label} ▾
