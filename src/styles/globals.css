@@ -22,6 +22,7 @@
 
   /* Layout */
   --container: 1180px;
+  --header-h: 71px;
   --radius: 10px;
   --radius-sm: 6px;
   --shadow-sm: 0 1px 3px rgba(23, 50, 75, 0.08);
@@ -242,13 +243,38 @@ p {
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+/* Peste poza de pe prima pagină: transparent, alb sau negru după luminozitatea pozei. */
+.site-header.over-photo {
+  --navy: #fff;
+  --navy-500: #fff;
+  --line: rgba(255, 255, 255, 0.5);
+  background: transparent;
+  backdrop-filter: none;
+  border-bottom-color: transparent;
+}
+.site-header.over-photo[data-tone="light"] {
+  --navy: #111;
+  --navy-500: #111;
+  --line: rgba(0, 0, 0, 0.4);
+}
+/* Submeniul rămâne un panou alb, cu culorile obișnuite. */
+.site-header.over-photo .dropdown {
+  --navy: #17324b;
+  --line: #e4e1da;
+}
+.site-header.over-photo .nav-toggle {
+  color: var(--navy);
 }
 .topbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  padding: 14px 24px;
+  /* Pe toată lățimea ecranului: sigla la stânga, meniul la dreapta. */
+  max-width: none;
+  padding: 14px clamp(24px, 2vw, 32px);
 }
 .brand {
   flex-shrink: 0;
@@ -393,10 +419,12 @@ p {
   position: relative;
   display: flex;
   align-items: center;
-  /* Tot ecranul de sub header, dar nu mai înalt decât poza 3:2, ca să nu taie lateralele. */
-  height: min(calc(100vh - 71px), 66.6vw);
-  height: min(calc(100svh - 71px), 66.6vw);
-  min-height: 460px;
+  /* Tot ecranul, dar nu mai înalt decât poza 3:2, ca să nu taie lateralele. */
+  height: min(100vh, 66.6vw);
+  height: min(100svh, 66.6vw);
+  min-height: 530px;
+  /* Poza urcă sub meniul transparent. */
+  margin-top: calc(-1 * var(--header-h));
   color: var(--hero-ink);
   overflow: hidden;
 }
@@ -413,6 +441,18 @@ p {
   object-fit: cover;
   object-position: 72% top;
 }
+/* Umbră în partea de sus, sub meniu. */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 150px;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(10, 10, 14, 0.6), rgba(10, 10, 14, 0));
+}
+.hero[data-top="light"]::before {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0));
+}
 /* Umbră ușoară (sau lumină, la pozele deschise) sub text, pentru lizibilitate. */
 .hero::after {
   content: "";
@@ -423,8 +463,8 @@ p {
 .hero-text {
   position: relative;
   z-index: 1;
-  /* Aliniază textul cu logo-ul din header. */
-  padding: 24px 24px 24px clamp(24px, calc((100vw - var(--container)) / 2 + 24px), 27vw);
+  /* Aliniază textul cu marginea stângă a conținutului de sub poză. */
+  padding: calc(var(--header-h) + 24px) 24px 24px clamp(24px, calc((100vw - var(--container)) / 2 + 24px), 27vw);
 }
 .hero-title {
   font-weight: 400;
@@ -467,9 +507,9 @@ p {
 @media (max-width: 640px), (max-aspect-ratio: 1/1) {
   .hero {
     align-items: flex-end;
-    height: calc(100vh - 69px);
-    height: calc(100svh - 69px);
-    min-height: 640px;
+    height: 100vh;
+    height: 100svh;
+    min-height: 710px;
   }
   .hero[data-narrow="dark"] {
     --hero-ink: #fff;
@@ -1197,6 +1237,9 @@ p {
 /* ---------- Responsive ---------- */
 /* Sub acest prag, logo + meniu + telefon nu mai încap comod pe un rând. */
 @media (max-width: 1080px) {
+  :root {
+    --header-h: 69px;
+  }
   .topbar {
     position: relative;
     gap: 16px;
