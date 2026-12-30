@@ -14,11 +14,23 @@ export function GET(req: NextRequest) {
     );
   }
 
+  // Păstrat și într-un cookie, ca /api/callback să confirme că login-ul a pornit din acest browser.
+  const state = crypto.randomUUID();
+
   const authorize = new URL("https://github.com/login/oauth/authorize");
   authorize.searchParams.set("client_id", clientId);
   authorize.searchParams.set("redirect_uri", `${origin}/api/callback`);
   authorize.searchParams.set("scope", "repo");
-  authorize.searchParams.set("state", crypto.randomUUID());
+  authorize.searchParams.set("state", state);
 
-  return NextResponse.redirect(authorize.toString());
+  const res = NextResponse.redirect(authorize.toString());
+  res.cookies.set("cms_oauth_state", state, {
+    httpOnly: true,
+    secure: origin.startsWith("https://"),
+    // "lax", nu "strict": cookie-ul trebuie trimis la întoarcerea de pe github.com.
+    sameSite: "lax",
+    path: "/api/callback",
+    maxAge: 600,
+  });
+  return res;
 }
