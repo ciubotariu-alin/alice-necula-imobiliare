@@ -15,7 +15,7 @@ export default function PropertyCard({ property }: { property: Property }) {
         <div className="badges">
           <span className={`badge status ${property.status}`}>{statusLabel[property.status]}</span>
           {property.zeroCommission && <span className="badge green">0% comision</span>}
-          {property.exclusive && <span className="badge gold">Reprezentare exclusivă</span>}
+          {property.exclusive && <span className="badge accent">Reprezentare exclusivă</span>}
         </div>
         {property.image ? (
           <img src={property.image} alt={property.title} className="property-photo" />

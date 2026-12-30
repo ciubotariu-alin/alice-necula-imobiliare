@@ -29,7 +29,7 @@ export default function BlogPage() {
             {posts.map((post) => (
               <Link href={`/blog/${post.slug}`} className="property-card" key={post.slug}>
                 <div className="property-media">
-                  <span className="badge gold" style={{ position: "absolute", top: 12, left: 12, zIndex: 2 }}>
+                  <span className="badge accent" style={{ position: "absolute", top: 12, left: 12, zIndex: 2 }}>
                     {post.category}
                   </span>
                   {post.image ? (

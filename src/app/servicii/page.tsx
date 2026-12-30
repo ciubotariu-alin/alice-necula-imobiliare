@@ -36,7 +36,7 @@ export default function ServiciiPage() {
                 ))}
               </ul>
             </div>
-            <div className="panel gold">
+            <div className="panel accent">
               <SectionTitle
                 eyebrow="Exclusivitate"
                 title="De ce un agent imobiliar exclusiv"

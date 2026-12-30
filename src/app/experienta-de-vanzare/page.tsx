@@ -36,7 +36,7 @@ export default function ExperiencePage() {
               className="play-badge"
               style={{ width: 48, height: 48, background: "var(--cream)", flex: "none" }}
             >
-              <IconPlay style={{ color: "var(--gold-dark)" }} />
+              <IconPlay style={{ color: "var(--accent-dark)" }} />
             </span>
             <p style={{ margin: 0, fontStyle: "italic", color: "var(--navy)" }}>
               „Dacă nu știi încotro, orice drum te va duce acolo.”
@@ -73,7 +73,7 @@ export default function ExperiencePage() {
                 ))}
               </ul>
             </div>
-            <div className="panel gold">
+            <div className="panel accent">
               <SectionTitle eyebrow="Transparent" title="Oferta financiară" plain />
               <ul className="check-list">
                 {financialOffer.map((item) => (

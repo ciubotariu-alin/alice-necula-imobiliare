@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <div className="brand" style={{ marginBottom: 16 }}>
-              <span className="brand-mark" style={{ color: "#fff", borderColor: "var(--gold)" }}>
+              <span className="brand-mark" style={{ color: "#fff", borderColor: "var(--accent)" }}>
                 N
               </span>
               <span className="brand-name">{site.name}</span>

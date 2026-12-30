@@ -2,7 +2,7 @@ import { IconImage } from "./icons";
 
 type Props = {
   label?: string;
-  variant?: "default" | "gold" | "navy";
+  variant?: "default" | "accent" | "navy";
   className?: string;
   showIcon?: boolean;
 };

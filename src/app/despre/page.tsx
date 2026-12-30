@@ -78,7 +78,7 @@ export default function DesprePage() {
           <div className="grid grid-4">
             {stats.map((s) => (
               <div className="panel" key={s.label} style={{ textAlign: "center" }}>
-                <div style={{ fontFamily: "var(--font-display)", fontSize: "2.2rem", color: "var(--gold-dark)" }}>
+                <div style={{ fontFamily: "var(--font-display)", fontSize: "2.2rem", color: "var(--accent-dark)" }}>
                   {s.value}
                 </div>
                 <div style={{ color: "var(--muted)", fontSize: "0.9rem" }}>{s.label}</div>

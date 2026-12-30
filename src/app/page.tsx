@@ -18,7 +18,7 @@ import { faqSchema } from "@/lib/seo";
 const features = [
   { title: "Experiența de vânzare", sub: "Cum lucrăm împreună", href: "/experienta-de-vanzare", variant: "navy" as const, img: media.featureExperienta },
   { title: "Proprietăți", sub: "Listate exclusiv", href: "/portofoliu", variant: "default" as const, img: media.featureProprietati },
-  { title: "Amarant & cuișoare", sub: "Blog · chestii imobiliare", href: "/blog", variant: "gold" as const, img: media.featureBlog },
+  { title: "Amarant & cuișoare", sub: "Blog · chestii imobiliare", href: "/blog", variant: "accent" as const, img: media.featureBlog },
 ];
 
 const videos = videosData.items;
@@ -195,7 +195,7 @@ export default function HomePage() {
         <div className="container">
           <div className="center head-block">
             <h2 className="section-title plain">
-              Folosește avantajul <strong style={{ color: "var(--gold-dark)" }}>{site.name}</strong> pentru tranzacția ta
+              Folosește avantajul <strong style={{ color: "var(--accent-dark)" }}>{site.name}</strong> pentru tranzacția ta
             </h2>
             <p className="lead" style={{ fontStyle: "italic" }}>
               Încredere confirmată de clienți reali.
