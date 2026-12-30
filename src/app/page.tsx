@@ -27,24 +27,35 @@ export default function HomePage() {
   return (
     <>
       {/* HERO */}
-      <section className="hero">
-        <div className="hero-bg" style={{ backgroundImage: `url(${media.hero})` }} />
-        <div className="hero-inner">
-          <h1 className="hero-title">{site.name}</h1>
-          <div className="hero-role">{site.role}</div>
-          <div className="hero-socials">
-            {site.socials.map((s) => {
-              const Icon = socialIcons[s.icon];
-              return (
-                <a key={s.label} href={s.href} aria-label={s.label} target="_blank" rel="noreferrer">
-                  {Icon && <Icon />}
-                </a>
-              );
-            })}
+      {/* Tonul pozei (dark/light) vine din next.config.mjs și decide culoarea textului. */}
+      <section
+        className="hero"
+        data-wide={process.env.HERO_TONE_WIDE}
+        data-narrow={process.env.HERO_TONE_NARROW}
+      >
+        <img src={media.hero} alt={`${site.name}, ${site.role.toLowerCase()}`} className="hero-photo" fetchPriority="high" />
+        <div className="hero-text">
+          <div className="hero-inner">
+            <h1 className="hero-title">
+              <span>Scoatem casa </span>
+              <span>în piață. Pe tine, </span>
+              <span>din toată agitația.</span>
+            </h1>
+            <p className="hero-lead">
+              Ai decis să vinzi. Cât din ziua ta vrei să dedici telefoanelor, vizionărilor și
+              discuțiilor despre preț?
+            </p>
+            <div className="hero-socials">
+              {site.socials.map((s) => {
+                const Icon = socialIcons[s.icon];
+                return (
+                  <a key={s.label} href={s.href} aria-label={s.label} target="_blank" rel="noreferrer">
+                    {Icon && <Icon />}
+                  </a>
+                );
+              })}
+            </div>
           </div>
-          <Link href="/servicii" className="btn btn-outline">
-            Servicii proprietari
-          </Link>
         </div>
       </section>
 

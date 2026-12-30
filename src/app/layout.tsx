@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { EB_Garamond } from "next/font/google";
 import "@/styles/globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -6,6 +7,13 @@ import JsonLd from "@/components/JsonLd";
 import { site } from "@/data/site";
 import { realEstateAgentSchema, webSiteSchema } from "@/lib/seo";
 import { getReviews } from "@/lib/googleReviews";
+
+const garamond = EB_Garamond({
+  subsets: ["latin", "latin-ext"],
+  style: ["normal", "italic"],
+  display: "swap",
+  variable: "--font-garamond",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -56,7 +64,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   // recenziile vizibile). Astfel, datele SEO rămân mereu sincrone cu realitatea.
   const { rating, total } = await getReviews();
   return (
-    <html lang="ro">
+    <html lang="ro" className={garamond.variable}>
       <body>
         <JsonLd data={[realEstateAgentSchema({ rating, reviewCount: total }), webSiteSchema()]} />
         <Header />
