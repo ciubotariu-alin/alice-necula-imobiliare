@@ -781,6 +781,7 @@ p {
   position: absolute;
   top: 12px;
   left: 12px;
+  right: 12px;
   display: flex;
   gap: 6px;
   flex-wrap: wrap;
@@ -803,10 +804,6 @@ p {
   background: #2f7d54;
 }
 .badge.status {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  left: auto;
   background: #b23b3b;
 }
 .badge.status.rezervat {

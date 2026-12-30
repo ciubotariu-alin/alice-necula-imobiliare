@@ -13,10 +13,10 @@ export default function PropertyCard({ property }: { property: Property }) {
     <article className="property-card">
       <div className="property-media">
         <div className="badges">
+          <span className={`badge status ${property.status}`}>{statusLabel[property.status]}</span>
           {property.zeroCommission && <span className="badge green">0% comision</span>}
           {property.exclusive && <span className="badge gold">Reprezentare exclusivă</span>}
         </div>
-        <span className={`badge status ${property.status}`}>{statusLabel[property.status]}</span>
         {property.image ? (
           <img src={property.image} alt={property.title} className="property-photo" />
         ) : (
