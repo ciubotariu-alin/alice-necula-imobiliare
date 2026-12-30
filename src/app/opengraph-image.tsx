@@ -28,7 +28,7 @@ export default function OpengraphImage() {
             fontSize: 30,
             letterSpacing: 8,
             textTransform: "uppercase",
-            color: "#c29a4a",
+            color: "#dc9c86",
             marginBottom: 28,
           }}
         >
@@ -54,10 +54,10 @@ export default function OpengraphImage() {
             gap: 16,
             marginTop: 56,
             fontSize: 28,
-            color: "#c29a4a",
+            color: "#dc9c86",
           }}
         >
-          <div style={{ width: 60, height: 3, background: "#c29a4a" }} />
+          <div style={{ width: 60, height: 3, background: "#dc9c86" }} />
           {site.url.replace(/^https?:\/\//, "")}
         </div>
       </div>

@@ -55,7 +55,7 @@ export default function ProprietariPage() {
           <div className="grid grid-4">
             {steps.map((s) => (
               <div className="panel" key={s.n}>
-                <div style={{ fontFamily: "var(--font-display)", fontSize: "1.8rem", color: "var(--gold)" }}>
+                <div style={{ fontFamily: "var(--font-display)", fontSize: "1.8rem", color: "var(--accent)" }}>
                   {s.n}
                 </div>
                 <h4 style={{ margin: "6px 0" }}>{s.t}</h4>
