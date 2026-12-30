@@ -3,6 +3,7 @@ import sharp from "sharp";
 // Zonele din poză peste care stă textul, ca fracțiuni [stânga, sus, lățime, înălțime].
 // Trebuie să corespundă cu așezarea textului din globals.css (secțiunea Hero).
 const AREAS = {
+  top: [0, 0, 1, 0.1], // meniul, sus peste poză
   wide: [0, 0.15, 0.48, 0.6], // ecran lat: text în stânga
   narrow: [0.4, 0.5, 0.45, 0.5], // ecran îngust: text în partea de jos
 };
@@ -38,5 +39,5 @@ export async function heroTone(file) {
     return sum / n > THRESHOLD ? "light" : "dark";
   };
 
-  return { wide: tone(AREAS.wide), narrow: tone(AREAS.narrow) };
+  return { top: tone(AREAS.top), wide: tone(AREAS.wide), narrow: tone(AREAS.narrow) };
 }

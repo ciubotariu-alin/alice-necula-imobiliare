@@ -10,7 +10,7 @@ async function getHeroTone() {
     return await heroTone(path.join("public", decodeURI(hero)));
   } catch (error) {
     console.warn("Nu am putut analiza poza principală; folosesc text alb.", error);
-    return { wide: "dark", narrow: "dark" };
+    return { top: "dark", wide: "dark", narrow: "dark" };
   }
 }
 
@@ -19,7 +19,7 @@ export default async function config() {
   const tone = await getHeroTone();
   return {
     reactStrictMode: true,
-    env: { HERO_TONE_WIDE: tone.wide, HERO_TONE_NARROW: tone.narrow },
+    env: { HERO_TONE_TOP: tone.top, HERO_TONE_WIDE: tone.wide, HERO_TONE_NARROW: tone.narrow },
     async rewrites() {
       return [
         // Panoul de administrare (fișier static din public/admin/)

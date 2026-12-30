@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { nav, site } from "@/data/site";
@@ -8,13 +8,24 @@ import { IconPhone } from "./icons";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // Pe prima pagină, meniul stă transparent peste poză până la derulare sau deschiderea meniului ☰.
+  const overPhoto = pathname === "/" && !scrolled && !open;
 
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
   return (
-    <header className="site-header">
+    <header className={`site-header ${overPhoto ? "over-photo" : ""}`} data-tone={process.env.HERO_TONE_TOP}>
       <div className="container topbar">
         <Link href="/" className="brand" aria-label="Alice Necula - acasă">
           <span className="brand-mark">N</span>

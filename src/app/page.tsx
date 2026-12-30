@@ -30,6 +30,7 @@ export default function HomePage() {
       {/* Tonul pozei (dark/light) vine din next.config.mjs și decide culoarea textului. */}
       <section
         className="hero"
+        data-top={process.env.HERO_TONE_TOP}
         data-wide={process.env.HERO_TONE_WIDE}
         data-narrow={process.env.HERO_TONE_NARROW}
       >
