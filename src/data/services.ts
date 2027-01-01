@@ -1,6 +1,6 @@
-export const whyClients = [
+export const whyClients = (googleRating: number) => [
   "Experiență neîntreruptă în piața imobiliară din 2014",
-  "4.9★ în Google, din recenzii reale",
+  `${googleRating.toFixed(1)}★ în Google, din recenzii reale`,
   "Competențe certificate",
   "Expertiză demonstrabilă",
   "Implicare în comunitatea profesională",

@@ -42,7 +42,7 @@ export default function ExperiencePage() {
               „Dacă nu știi încotro, orice drum te va duce acolo.”
             </p>
           </div>
-          <p style={{ fontSize: "1.08rem", color: "#3a3f47" }}>{experienceIntro}</p>
+          <p style={{ fontSize: "1.08rem", color: "#3e3e3e" }}>{experienceIntro}</p>
         </div>
       </section>
 

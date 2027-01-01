@@ -196,7 +196,7 @@ export default function HomePage() {
                         </div>
                       </div>
                     )}
-                    <div className="vc-label" style={{ color: "#dfe7ee" }}>
+                    <div className="vc-label" style={{ color: "#e6e6e6" }}>
                       {v.label}
                     </div>
                   </div>
@@ -314,7 +314,7 @@ export default function HomePage() {
             <div>
               <SectionTitle
                 eyebrow="Evaluare gratuită"
-                title={<>Cât valorează casa ta în 2026?</>}
+                title={<>Cât valorează casa ta în 2027?</>}
                 plain
               />
               <p className="lead">Vânzarea începe cu o conversație.</p>

@@ -15,9 +15,6 @@ export const metadata: Metadata = {
 export default function CaseStudyPage() {
   return (
     <div className="case-study">
-      {storyIsDraft && (
-        <p className="story-draft">Poveste în lucru: urmează datele reale ale vânzării.</p>
-      )}
       <section className="story-hero">
         <div className="container">
           <div className="pill">Studiu de caz</div>
@@ -29,6 +26,9 @@ export default function CaseStudyPage() {
         </div>
       </section>
 
+      {storyIsDraft && (
+        <p className="story-draft">Poveste în lucru: urmează datele reale ale vânzării.</p>
+      )}
       <section className="story-night">
         <div className="container">
           <HouseStory chapters={chapters} />
