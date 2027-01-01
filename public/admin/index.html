@@ -108,12 +108,42 @@
               ],
             },
             {
+              name: "media",
+              label: "Alice în media",
+              files: [
+                {
+                  name: "lista",
+                  label: "Apariții în media",
+                  file: "content/press.json",
+                  fields: [
+                    {
+                      name: "items",
+                      label: "Apariții",
+                      label_singular: "Apariție",
+                      widget: "list",
+                      add_to_top: true,
+                      required: false,
+                      summary: "{{fields.title}}",
+                      hint: "Prima apare mare pe prima pagină, restul în lista de lângă ea. Trage de ele ca să schimbi ordinea.",
+                      fields: [
+                        { name: "title", label: "Titlu", widget: "string" },
+                        { name: "kind", label: "Tip", widget: "string", required: false, hint: "ex: Interviu, Podcast, Articol, Video" },
+                        { name: "source", label: "Unde a apărut", widget: "string", required: false, hint: "ex: imopedia.ro, 2019" },
+                        { name: "url", label: "Link", widget: "string", hint: "Linkul întreg, cu https://. Un video YouTube pus primul pornește direct pe site." },
+                        { name: "image", label: "Imagine", widget: "image", required: false },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+            {
               name: "video",
               label: "Video",
               files: [
                 {
                   name: "lista",
-                  label: "Secțiune video",
+                  label: "Video la Experiența clientului",
                   file: "content/videos.json",
                   fields: [
                     {
@@ -187,10 +217,9 @@
                   file: "content/media.json",
                   fields: [
                     { name: "hero", label: "Poza mare de sus (hero)", widget: "image" },
-                    { name: "aliceHome", label: "Poză „Despre mine\" (prima pagină)", widget: "image" },
                     { name: "aliceAbout", label: "Poză pagina Despre", widget: "image" },
                     { name: "featureExperienta", label: "Caseta „Experiența de vânzare / Cum lucrăm împreună”", widget: "image", required: false },
-                    { name: "featureProprietati", label: "Caseta „Proprietăți / Listate exclusiv”", widget: "image", required: false },
+                    { name: "featureServicii", label: "Caseta „Servicii / Reprezentare exclusivă”", widget: "image", required: false },
                     { name: "featureBlog", label: "Caseta „Blog / Amarant & cuișoare”", widget: "image", required: false },
                   ],
                 },

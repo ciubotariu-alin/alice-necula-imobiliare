@@ -4,10 +4,9 @@ import { neighborhoods } from "@/data/neighborhoods";
 import { listedProperties, soldProperties } from "@/data/properties";
 import { socialIcons, IconHouse } from "@/components/icons";
 import Placeholder from "@/components/Placeholder";
-import videosData from "../../content/videos.json";
 import media from "../../content/media.json";
-import { videoEmbed } from "@/lib/embed";
 import SectionTitle from "@/components/SectionTitle";
+import Press from "@/components/Press";
 import PropertyCard from "@/components/PropertyCard";
 import Reviews from "@/components/Reviews";
 import ContactForm from "@/components/ContactForm";
@@ -17,15 +16,9 @@ import { faqSchema } from "@/lib/seo";
 
 const features = [
   { title: "Experiența clientului", sub: "Cum lucrăm împreună", href: "/experienta-de-vanzare", variant: "navy" as const, img: media.featureExperienta },
-  { title: "Proprietăți", sub: "Listate exclusiv", href: "/portofoliu", variant: "default" as const, img: media.featureProprietati },
+  { title: "Servicii", sub: "Reprezentare exclusivă", href: "/servicii", variant: "default" as const, img: media.featureServicii },
   { title: "Amarant & cuișoare", sub: "Blog · chestii imobiliare", href: "/blog", variant: "accent" as const, img: media.featureBlog },
 ];
-
-// Un video fără link valid în CMS nu apare pe site.
-const videos = videosData.items.flatMap((v) => {
-  const embed = videoEmbed(v.url);
-  return embed ? [{ ...v, embed }] : [];
-});
 
 export default function HomePage() {
   return (
@@ -74,8 +67,8 @@ export default function HomePage() {
             </h2>
             <div className="intro-text">
               <p className="intro-lead">
-                Cred că, atunci când îți scoți casa la vânzare, <span className="nowrap">n-ar</span>{" "}
-                trebui să-ți dai și viața peste cap.
+                Atunci când îți scoți casa la vânzare, <span className="nowrap">n-ar</span>{" "}
+                trebui <span className="nowrap">să-ți</span> dai și viața peste cap.
               </p>
               <p>
                 De aceea am creat serviciul de vânzare prin reprezentant personal. Preiau relația ta cu
@@ -114,61 +107,31 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ABOUT SPLIT */}
+      {/* SOLD PROPERTIES */}
       <section className="section alt">
         <div className="container">
-          <div className="split">
-            <img src={media.aliceHome} alt="Alice Necula, agent imobiliar" className="split-photo" />
-            <div className="about-text">
-              <SectionTitle
-                eyebrow="Despre mine"
-                title="Construiesc relații, nu doar tranzacții"
-              />
-              <p>
-                Greu de găsit un agent imobiliar mai receptiv și mai dedicat în slujba
-                clienților săi. Abordând strategic un mod de lucru exclusiv, bazat pe
-                seriozitate, încredere și o bună cunoaștere a pieței și a practicilor
-                imobiliare, și având o carieră de peste {site.yearsExperience} ani, Alice a
-                acumulat o experiență semnificativă în domeniul tranzacțiilor imobiliare pe
-                segmentul rezidențial.
-              </p>
-              <p>
-                Expertiza profesională a lui Alice oferă vânzătorilor din zona de nord a
-                Bucureștiului un avantaj distinct în această piață competitivă.
-              </p>
-              <Link href="/contact" className="btn btn-primary" style={{ marginTop: 8 }}>
-                Contact
+          <SectionTitle
+            eyebrow="Rezultate"
+            title="Proprietăți vândute"
+            lead="Tranzacții finalizate cu succes, în interesul vânzătorilor pe care i-am reprezentat."
+          />
+          <div className="grid grid-3">
+            {soldProperties.slice(0, 3).map((p) => (
+              <PropertyCard key={p.id} property={p} />
+            ))}
+          </div>
+          {soldProperties.length > 3 && (
+            <div style={{ marginTop: 28 }}>
+              <Link href="/portofoliu/vandute" className="btn btn-primary">
+                Vezi toate vânzările
               </Link>
             </div>
-          </div>
+          )}
         </div>
       </section>
 
-      {/* VIDEOS */}
-      <section className="section navy">
-        <div className="container">
-          <SectionTitle
-            eyebrow="Video"
-            title="Rezultatele încep cu valorile"
-            center
-          />
-          <div className="video-grid">
-            {videos.map((v) => (
-              <div className="video-card" key={v.label}>
-                <div className={`video-embed${v.embed.portrait ? " portrait" : ""}`}>
-                  <iframe
-                    src={v.embed.src}
-                    title={v.label}
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowFullScreen
-                  />
-                </div>
-                <div className="vc-label">{v.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* ALICE ÎN MEDIA */}
+      <Press />
 
       {/* REVIEWS */}
       <section className="section">
@@ -231,31 +194,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SOLD PROPERTIES */}
-      <section className="section alt">
-        <div className="container">
-          <SectionTitle
-            eyebrow="Rezultate"
-            title="Proprietăți vândute"
-            lead="Tranzacții finalizate cu succes, în interesul vânzătorilor pe care i-am reprezentat."
-          />
-          <div className="grid grid-3">
-            {soldProperties.slice(0, 3).map((p) => (
-              <PropertyCard key={p.id} property={p} />
-            ))}
-          </div>
-          {soldProperties.length > 3 && (
-            <div style={{ marginTop: 28 }}>
-              <Link href="/portofoliu/vandute" className="btn btn-primary">
-                Vezi toate vânzările
-              </Link>
-            </div>
-          )}
-        </div>
-      </section>
-
       {/* FAQ */}
-      <section className="section">
+      <section className="section alt">
         <div className="container">
           <JsonLd data={faqSchema(faqs)} />
           <div className="center head-block">
@@ -277,7 +217,7 @@ export default function HomePage() {
       </section>
 
       {/* CTA / CONTACT */}
-      <section className="section alt" id="evaluare">
+      <section className="section" id="evaluare">
         <div className="container">
           <div className="split split-wide">
             <div>

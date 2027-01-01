@@ -22,8 +22,8 @@ export default async function ServiciiPage() {
             Servicii în <em>București Nord, <span className="nowrap">Sector 1</span></em>
           </h1>
           <p>
-            Cred că, atunci când îți scoți casa la vânzare, <span className="nowrap">n-ar</span>{" "}
-            trebui să-ți dai și viața peste cap.
+            Atunci când îți scoți casa la vânzare, <span className="nowrap">n-ar</span>{" "}
+            trebui <span className="nowrap">să-ți</span> dai și viața peste cap.
           </p>
         </div>
       </section>

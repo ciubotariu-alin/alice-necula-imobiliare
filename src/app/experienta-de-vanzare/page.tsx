@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { experienceIntro, experienceSteps } from "@/data/experience";
 import { whyHireMe, financialOffer } from "@/data/services";
+import Videos, { videos } from "@/components/Videos";
 import SectionTitle from "@/components/SectionTitle";
 
 export const metadata: Metadata = {
@@ -25,16 +26,19 @@ export default function ExperiencePage() {
       </section>
 
       <section className="section">
-        <div className="container prose" style={{ margin: "0 auto" }}>
-          <div
-            className="panel"
-            style={{ display: "flex", gap: 16, alignItems: "center", marginBottom: 32 }}
-          >
-            <p style={{ margin: 0, fontStyle: "italic", color: "var(--navy)" }}>
-              „Dacă nu știi încotro, orice drum te va duce acolo.”
-            </p>
+        <div className={`container ${videos.length ? "with-video" : "prose"}`} style={{ margin: "0 auto" }}>
+          <div>
+            <div
+              className="panel"
+              style={{ display: "flex", gap: 16, alignItems: "center", marginBottom: 32 }}
+            >
+              <p style={{ margin: 0, fontStyle: "italic", color: "var(--navy)" }}>
+                „Dacă nu știi încotro, orice drum te va duce acolo.”
+              </p>
+            </div>
+            <p style={{ fontSize: "1.08rem", color: "#3e3e3e" }}>{experienceIntro}</p>
           </div>
-          <p style={{ fontSize: "1.08rem", color: "#3e3e3e" }}>{experienceIntro}</p>
+          {videos.length > 0 && <div><Videos /></div>}
         </div>
       </section>
 
