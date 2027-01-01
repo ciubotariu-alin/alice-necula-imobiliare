@@ -23,21 +23,21 @@
     },
     {
       "name": "Domenii",
-      "image": "",
+      "image": "/images/cartiere/domenii-agronomie.webp",
       "description": "Zonă premium, cu vile și apartamente elegante, foarte căutată.",
       "intro": "Domenii este una dintre cele mai apreciate zone din nordul Bucureștiului, cu arhitectură interbelică, străzi liniștite și cerere constantă.",
       "slug": "domenii"
     },
     {
       "name": "1 Mai",
-      "image": "",
+      "image": "/images/cartiere/1-mai-intersectie.webp",
       "description": "Cartier central-nordic, cu acces excelent și infrastructură matură.",
       "intro": "1 Mai (Ion Mihalache) este o zonă centrală-nordică apreciată pentru accesul rapid oriunde în oraș și pentru fondul locativ solid.",
       "slug": "1-mai"
     },
     {
       "name": "Șișești",
-      "image": "",
+      "image": "/images/cartiere/sisesti-padure.webp",
       "description": "Zonă rezidențială cu case și proiecte noi, aproape de verdeață.",
       "intro": "Sisești atrage cumpărători care caută case și proiecte rezidențiale noi, într-o zonă în dezvoltare din nordul orașului.",
       "slug": "sisesti"
@@ -51,10 +51,45 @@
     },
     {
       "name": "Băneasa",
-      "image": "",
+      "image": "/images/cartiere/baneasa-minovici.webp",
       "description": "Zonă premium, cu vile, spații verzi și proiecte de lux.",
       "intro": "Băneasa este sinonimă cu locuirea premium în nordul Capitalei: vile, ansambluri exclusiviste și proximitatea pădurii.",
       "slug": "baneasa"
+    },
+    {
+      "name": "Aviației",
+      "image": "/images/cartiere/aviatiei-vedere.webp",
+      "description": "Blocuri joase, metrou și birouri, lângă Parcul Herăstrău.",
+      "intro": "Aviației are blocuri de trei și patru etaje, ansambluri noi și metrou în cartier. Este căutat de cei care lucrează în birourile din nord.",
+      "slug": "aviatiei"
+    },
+    {
+      "name": "Floreasca",
+      "image": "/images/cartiere/floreasca-lac.webp",
+      "description": "Cartier verde pe malul lacului, cu blocuri joase și parcuri.",
+      "intro": "Floreasca îmbină blocurile cu patru etaje din anii 1950 cu clădiri noi, lângă lac și parcuri. Diferențele de preț dintre vechi și nou sunt mari.",
+      "slug": "floreasca"
+    },
+    {
+      "name": "Victoriei",
+      "image": "/images/cartiere/victoriei-piata.webp",
+      "description": "Legătura dintre centru și nord, cu două magistrale de metrou.",
+      "intro": "Zona Victoriei are case istorice pe străzile laterale și blocuri mari la bulevard, cu metrou, muzee și birouri la câțiva pași.",
+      "slug": "victoriei"
+    },
+    {
+      "name": "Grivița",
+      "image": "/images/cartiere/grivita-gara.webp",
+      "description": "Case cu grădină și blocuri, aproape de Gara de Nord.",
+      "intro": "Grivița s-a format în jurul Atelierelor CFR. Are case mici cu grădină, în Parcelarea Steaua, blocuri la bulevard și metrou.",
+      "slug": "grivita"
+    },
+    {
+      "name": "Vatra Nouă",
+      "image": "",
+      "description": "Zonă rezidențială în nord-vestul Băneasei, între lac și pădure.",
+      "intro": "Vatra Nouă continuă Băneasa spre nord-vest. Este o zonă rezidențială, unde strada și utilitățile contează mai mult decât numele cartierului.",
+      "slug": "vatra-noua"
     }
   ]
 }
