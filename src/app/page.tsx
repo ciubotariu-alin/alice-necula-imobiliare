@@ -84,7 +84,7 @@ export default function HomePage() {
                 autoritatea asupra condițiilor comerciale și primești recomandări argumentate pentru
                 decizii informate.
               </p>
-              <Link href="/despre" className="btn btn-navy">
+              <Link href="/despre" className="btn btn-primary">
                 Despre Alice
               </Link>
             </div>
@@ -133,7 +133,7 @@ export default function HomePage() {
                 Expertiza profesională a lui Alice oferă vânzătorilor din zona de nord a
                 Bucureștiului un avantaj distinct în această piață competitivă.
               </p>
-              <Link href="/contact" className="btn btn-beige" style={{ marginTop: 8 }}>
+              <Link href="/contact" className="btn btn-primary" style={{ marginTop: 8 }}>
                 Contact
               </Link>
             </div>
@@ -236,7 +236,7 @@ export default function HomePage() {
             ))}
           </div>
           <div style={{ marginTop: 28 }}>
-            <Link href="/portofoliu" className="btn btn-ghost">
+            <Link href="/portofoliu" className="btn btn-primary">
               Vezi toate proprietățile
             </Link>
           </div>

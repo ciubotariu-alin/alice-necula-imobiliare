@@ -104,7 +104,7 @@ export default function ContactForm({ compact = false }: Props) {
 
       <div className="field full" style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 14 }}>
         <span className="form-note">Datele tale sunt folosite doar pentru a te contacta.</span>
-        <button type="submit" className="btn btn-navy" disabled={sending}>
+        <button type="submit" className="btn btn-primary" disabled={sending}>
           {sending ? "Se trimite…" : "Trimite solicitarea"}
         </button>
       </div>

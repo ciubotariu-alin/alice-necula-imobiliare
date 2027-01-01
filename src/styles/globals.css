@@ -8,9 +8,11 @@
   --accent: #b0654f;
   --accent-dark: #8f4c39;
   --accent-light: #dc9c86;
+  /* Butoane: cuprul, cu o idee mai închis, ca scrisul alb să se citească bine. */
+  --btn: #ac614b;
+  --btn-hover: #8f4c39;
   --cream: #f8efeb;
   --cream-dark: #ecd9d1;
-  --beige-btn: #e3ccc2;
   --ink: #2b2b2b;
   --muted: #6e6e6e;
   --line: #e8dfda;
@@ -213,48 +215,32 @@ p {
   transition: all 0.2s ease;
   line-height: 1;
 }
+/* Toate butoanele sunt cupru rozat: pline, iar al doilea dintr-o pereche, doar cu contur. */
 .btn-primary {
-  background: var(--accent);
+  background: var(--btn);
   color: #fff;
-  border-color: var(--accent);
+  border-color: var(--btn);
 }
 .btn-primary:hover {
-  background: var(--accent-dark);
-  border-color: var(--accent-dark);
+  background: var(--btn-hover);
+  border-color: var(--btn-hover);
 }
+.btn-ghost,
 .btn-outline {
   background: transparent;
-  color: #fff;
-  border-color: rgba(255, 255, 255, 0.85);
+  color: var(--btn-hover);
+  border-color: var(--btn);
 }
+/* Pe fundal negru, conturul folosește nuanța deschisă, ca să se citească. */
+.btn-outline {
+  color: var(--accent-light);
+  border-color: var(--accent-light);
+}
+.btn-ghost:hover,
 .btn-outline:hover {
-  background: rgba(255, 255, 255, 0.12);
-}
-.btn-navy {
-  background: var(--navy);
+  background: var(--btn);
+  border-color: var(--btn);
   color: #fff;
-  border-color: var(--navy);
-}
-.btn-navy:hover {
-  background: var(--navy-700);
-}
-.btn-beige {
-  background: var(--beige-btn);
-  color: var(--navy);
-  border-color: var(--beige-btn);
-  letter-spacing: 0.1em;
-}
-.btn-beige:hover {
-  background: var(--cream-dark);
-}
-.btn-ghost {
-  background: transparent;
-  color: var(--navy);
-  border-color: var(--line);
-}
-.btn-ghost:hover {
-  border-color: var(--accent);
-  color: var(--accent-dark);
 }
 
 /* ---------- Header ---------- */
@@ -1652,12 +1638,6 @@ p {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
-}
-.ab-hero .btn-primary {
-  color: #0c0c0c;
-}
-.ab-hero .btn-primary:hover {
-  color: #fff;
 }
 .ab-stats {
   position: relative;

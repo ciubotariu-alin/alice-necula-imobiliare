@@ -83,7 +83,7 @@ export default function ExperiencePage() {
             </div>
           </div>
           <div style={{ marginTop: 40, textAlign: "center" }}>
-            <Link href="/contact" className="btn btn-navy">
+            <Link href="/contact" className="btn btn-primary">
               Începe cu o conversație
             </Link>
           </div>

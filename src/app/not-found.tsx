@@ -11,7 +11,7 @@ export default function NotFound() {
       </section>
       <section className="section">
         <div className="container center">
-          <Link href="/" className="btn btn-navy">Înapoi la prima pagină</Link>
+          <Link href="/" className="btn btn-primary">Înapoi la prima pagină</Link>
         </div>
       </section>
     </>

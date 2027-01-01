@@ -193,7 +193,7 @@ export default async function DesprePage() {
                   </div>
                 ))}
               </dl>
-              <Link href="/servicii" className="btn btn-navy">Serviciile mele</Link>
+              <Link href="/servicii" className="btn btn-primary">Serviciile mele</Link>
             </div>
           </div>
         </div>
@@ -208,7 +208,7 @@ export default async function DesprePage() {
           </div>
           <Reviews />
           <div className="center">
-            <Link href="/recenzii" className="btn btn-outline">Toate recenziile</Link>
+            <Link href="/recenzii" className="btn btn-primary">Toate recenziile</Link>
           </div>
         </div>
       </section>

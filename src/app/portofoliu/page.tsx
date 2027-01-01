@@ -62,7 +62,7 @@ export default function PortofoliuPage() {
             ))}
           </div>
           <div style={{ marginTop: 36, textAlign: "center" }}>
-            <Link href="/contact" className="btn btn-navy">
+            <Link href="/contact" className="btn btn-primary">
               Vrei să îți listezi proprietatea?
             </Link>
           </div>
