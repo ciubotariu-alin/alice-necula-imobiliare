@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SectionTitle from "@/components/SectionTitle";
+import { getReviews } from "@/lib/googleReviews";
 import { whyClients, exclusiveReasons, whyHireMe, financialOffer } from "@/data/services";
 
 export const metadata: Metadata = {
@@ -10,7 +11,8 @@ export const metadata: Metadata = {
     "Servicii pentru proprietari: reprezentare exclusivă, evaluare corectă, strategie de preț și gestionarea integrală a vânzării locuinței.",
 };
 
-export default function ServiciiPage() {
+export default async function ServiciiPage() {
+  const { rating } = await getReviews();
   return (
     <>
       <section className="page-hero">
@@ -31,7 +33,7 @@ export default function ServiciiPage() {
             <div>
               <SectionTitle eyebrow="De ce" title="De ce ajung clienții la mine" plain />
               <ul className="check-list">
-                {whyClients.map((item) => (
+                {whyClients(rating).map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
@@ -95,7 +97,7 @@ export default function ServiciiPage() {
         <div className="container">
           <div className="cta-band">
             <h2 className="section-title plain">Pregătit să discutăm despre vânzarea ta?</h2>
-            <p style={{ maxWidth: 620, margin: "0 auto 24px", color: "#cdd8e2" }}>
+            <p style={{ maxWidth: 620, margin: "0 auto 24px", color: "#d6d6d6" }}>
               Vânzarea începe cu o conversație. Programează o sesiune consultativă fără
               obligații.
             </p>

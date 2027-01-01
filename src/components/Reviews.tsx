@@ -1,4 +1,5 @@
 import { getReviews } from "@/lib/googleReviews";
+import ReviewText from "./ReviewText";
 
 function Stars({ n }: { n: number }) {
   const full = Math.round(n);
@@ -32,13 +33,11 @@ export default async function Reviews({ limit = 4 }: { limit?: number }) {
               <span className="avatar">{r.initial}</span>
               <div>
                 <div className="review-name">{r.author}</div>
-                <div className="review-date">{r.date}</div>
+                {r.date && <div className="review-date">{r.date}</div>}
               </div>
             </div>
             <Stars n={r.rating} />
-            <p className="review-text" style={{ marginTop: 8 }}>
-              {r.text}
-            </p>
+            <ReviewText text={r.text} />
           </article>
         ))}
       </div>

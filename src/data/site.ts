@@ -7,8 +7,9 @@ export const site = {
   email: "contact@alicenecula.ro",
   phone: "0755.133.936",
   phoneHref: "tel:+40755133936",
-  googleRating: 4.9,
-  googleReviews: 25,
+  // Doar rezervă: valorile afișate vin live din Google (getReviews). Actualizate la 1 ianuarie 2027.
+  googleRating: 4.7,
+  googleReviews: 44,
   yearsExperience: 12,
   sinceYear: 2014,
   // Adresa biroului — folosită în schema LocalBusiness (SEO local + GEO).
