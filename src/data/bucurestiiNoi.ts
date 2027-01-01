@@ -19,7 +19,7 @@ export const facts = [
 export const keyPoints = [
   "Străzi drepte, în grilă, cu parcele de circa 300 m² pentru case și vile mici.",
   "Case și vile din anii 1930, blocuri din anii 1950 și 1960, plus construcții noi.",
-  "Parcul Bazilescu, în centrul cartierului, păstrează arbori din vechii Codri ai Vlăsiei.",
+  "Parcul Bazilescu, în centru, păstrează arbori din vechii Codri ai Vlăsiei.",
   "Parcelarea Bazilescu este pe lista monumentelor istorice. Contează dacă renovezi sau vinzi.",
   "Pe Bd. Bucureștii Noi se refac liniile de tramvai, din aprilie 2026.",
 ];
@@ -44,7 +44,7 @@ export const housing = [
     alt: "Blocuri înalte din anii 1960 pe Bulevardul Bucureștii Noi",
     period: "1965–1970",
     title: "Blocurile cu 10 etaje",
-    text: "Construcții moderniste, ridicate tot de-a lungul bulevardului, împreună cu trei blocuri de patru etaje.",
+    text: "Construcții moderniste, ridicate tot pe bulevard, împreună cu trei blocuri de patru etaje.",
   },
 ];
 
@@ -171,7 +171,7 @@ export const sellerChecks = [
   },
   {
     title: "De cât timp ești proprietar?",
-    text: "Impozitul pe venitul din vânzare este de 3% dacă ai locuința de cel mult trei ani și de 1% dacă o ai de mai mult timp. Notarul îl calculează și îl reține.",
+    text: "Impozitul pe venitul din vânzare este de 3% dacă ai locuința de cel mult trei ani și de 1% dacă o ai de mai mult timp. Îl reține notarul.",
   },
   {
     title: "Ai plătit impozitul local?",
@@ -190,7 +190,7 @@ export const faqs = [
   },
   {
     q: "Cât costă un apartament în Bucureștii Noi?",
-    a: "În ianuarie 2027, prețul mediu cerut era de 2.378 € pe metru pătrat util, adică 125.500 € pentru două camere și 201.400 € pentru trei camere, conform oferteimobiliare.ro. Sunt prețuri din anunțuri. Prețul final este de obicei mai mic.",
+    a: "În ianuarie 2027, prețul mediu cerut era de 2.378 € pe metru pătrat util, adică 125.500 € pentru două camere și 201.400 € pentru trei camere, conform oferteimobiliare.ro. Sunt prețuri din anunțuri, iar cel final e de obicei mai mic.",
   },
   {
     q: "Au crescut prețurile în ultimul an?",

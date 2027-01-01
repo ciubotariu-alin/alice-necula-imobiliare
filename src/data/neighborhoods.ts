@@ -1,4 +1,5 @@
 import data from "../../content/neighborhoods.json";
+import guidePhotos from "./guides/photos.json";
 
 export type Neighborhood = {
   slug: string;
@@ -12,11 +13,15 @@ export type Neighborhood = {
 export const neighborhoods: Neighborhood[] = data.items as unknown as Neighborhood[];
 
 // Cartierele care au ghid propriu, în src/app/cartiere/. Celelalte duc la lista din Proprietăți.
-const guides = ["bucurestii-noi"];
+export const guides = [
+  "bucurestii-noi", "aviatiei", "baneasa", "damaroaia", "domenii", "floreasca", "grivita", "pajura", "sisesti", "1-mai",
+  "vatra-noua", "victoriei",
+];
 export const hoodHref = (slug: string) => (guides.includes(slug) ? `/cartiere/${slug}` : `/portofoliu#${slug}`);
 
 // Pozele cu licență liberă cer numele autorului lângă ele. Cheia e calea pozei: dacă o schimbi în /admin, mențiunea dispare.
 export const photoCredit: Record<string, { by: string; license: string; href: string }> = {
+  ...guidePhotos,
   "/images/cartiere/bucurestii-noi-blocuri-1960.webp": {
     by: "Neoclassicism Enthusiast",
     license: "CC BY-SA 4.0",

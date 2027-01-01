@@ -1,0 +1,807 @@
+{
+ "1-mai": {
+  "avg": 2251,
+  "offers": 15,
+  "yoy": 0.3,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "170.900 €",
+    "sqm": "2.251 €",
+    "range": "1.777 – 2.418 €",
+    "n": 15
+   },
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "221.900 €",
+    "sqm": "2.443 €",
+    "range": "1.933 – 2.561 €",
+    "n": 9
+   },
+   {
+    "type": "Construite până în 2009",
+    "avg": "106.700 €",
+    "sqm": "2.064 €",
+    "range": "1.721 – 2.409 €",
+    "n": 9
+   },
+   {
+    "type": "Case și vile",
+    "avg": "199.000 €",
+    "sqm": "2.277 €",
+    "range": "1.604 – 2.500 €",
+    "n": 5
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2023",
+    "v": 1523
+   },
+   {
+    "name": "Ian. 2024",
+    "v": 1567
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 2007
+   },
+   {
+    "name": "Ian. 2026",
+    "v": 2246
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 2251
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "580 €/lună",
+    "n": 12
+   }
+  ]
+ },
+ "aviatiei": {
+  "avg": 3474,
+  "offers": 61,
+  "yoy": 9.5,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "268.400 €",
+    "sqm": "3.474 €",
+    "range": "2.965 – 3.885 €",
+    "n": 61
+   },
+   {
+    "type": "Garsoniere",
+    "avg": "173.100 €",
+    "sqm": "3.877 €",
+    "range": "3.413 – 3.831 €",
+    "n": 7
+   },
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "203.600 €",
+    "sqm": "3.515 €",
+    "range": "3.040 – 3.888 €",
+    "n": 28
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "327.100 €",
+    "sqm": "3.232 €",
+    "range": "2.668 – 3.743 €",
+    "n": 15
+   },
+   {
+    "type": "Apartamente cu 4+ camere",
+    "avg": "727.500 €",
+    "sqm": "4.271 €",
+    "range": "2.669 – 5.192 €",
+    "n": 9
+   },
+   {
+    "type": "Construite din 2010",
+    "avg": "279.900 €",
+    "sqm": "3.530 €",
+    "range": "2.884 – 3.933 €",
+    "n": 37
+   },
+   {
+    "type": "Construite până în 2009",
+    "avg": "284.900 €",
+    "sqm": "3.514 €",
+    "range": "2.963 – 3.870 €",
+    "n": 13
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2023",
+    "v": 2252
+   },
+   {
+    "name": "Ian. 2024",
+    "v": 2624
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 2856
+   },
+   {
+    "name": "Ian. 2026",
+    "v": 3172
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 3474
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "755 €/lună",
+    "n": 38
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "1.175 €/lună",
+    "n": 17
+   }
+  ]
+ },
+ "baneasa": {
+  "avg": 3003,
+  "offers": 41,
+  "yoy": 11.4,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "220.300 €",
+    "sqm": "3.003 €",
+    "range": "2.515 – 3.258 €",
+    "n": 41
+   },
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "190.200 €",
+    "sqm": "3.147 €",
+    "range": "2.639 – 3.415 €",
+    "n": 20
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "273.100 €",
+    "sqm": "2.903 €",
+    "range": "2.410 – 3.179 €",
+    "n": 19
+   },
+   {
+    "type": "Construite din 2010",
+    "avg": "216.300 €",
+    "sqm": "3.175 €",
+    "range": "2.768 – 3.399 €",
+    "n": 25
+   },
+   {
+    "type": "Construite până în 2009",
+    "avg": "223.400 €",
+    "sqm": "2.658 €",
+    "range": "2.363 – 2.832 €",
+    "n": 13
+   },
+   {
+    "type": "Case și vile",
+    "avg": "674.800 €",
+    "sqm": "2.717 €",
+    "range": "1.977 – 3.038 €",
+    "n": 5
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2023",
+    "v": 2068
+   },
+   {
+    "name": "Ian. 2024",
+    "v": 2242
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 2532
+   },
+   {
+    "name": "Ian. 2026",
+    "v": 2696
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 3003
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "720 €/lună",
+    "n": 33
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "950 €/lună",
+    "n": 23
+   }
+  ]
+ },
+ "damaroaia": {
+  "avg": 2985,
+  "offers": 11,
+  "yoy": 5.3,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "234.300 €",
+    "sqm": "2.985 €",
+    "range": "2.413 – 3.505 €",
+    "n": 11
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "301.700 €",
+    "sqm": "2.860 €",
+    "range": "2.077 – 3.662 €",
+    "n": 6
+   },
+   {
+    "type": "Construite din 2010",
+    "avg": "240.200 €",
+    "sqm": "2.939 €",
+    "range": "2.327 – 3.129 €",
+    "n": 9
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2024",
+    "v": 2160
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 2685
+   },
+   {
+    "name": "Ian. 2026",
+    "v": 2834
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 2985
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "730 €/lună",
+    "n": 8
+   }
+  ]
+ },
+ "domenii": {
+  "avg": 3207,
+  "offers": 14,
+  "yoy": 7.8,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "211.800 €",
+    "sqm": "3.207 €",
+    "range": "2.462 – 3.674 €",
+    "n": 14
+   },
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "137.400 €",
+    "sqm": "2.843 €",
+    "range": "2.548 – 2.861 €",
+    "n": 8
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "311.000 €",
+    "sqm": "3.693 €",
+    "range": "2.240 – 5.235 €",
+    "n": 6
+   },
+   {
+    "type": "Construite până în 2009",
+    "avg": "147.500 €",
+    "sqm": "2.593 €",
+    "range": "2.418 – 2.837 €",
+    "n": 9
+   },
+   {
+    "type": "Case și vile",
+    "avg": "646.300 €",
+    "sqm": "3.083 €",
+    "range": "2.551 – 3.648 €",
+    "n": 8
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2023",
+    "v": 1937
+   },
+   {
+    "name": "Ian. 2024",
+    "v": 2145
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 1995
+   },
+   {
+    "name": "Ian. 2026",
+    "v": 2975
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 3207
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "635 €/lună",
+    "n": 13
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "905 €/lună",
+    "n": 8
+   }
+  ]
+ },
+ "floreasca": {
+  "avg": 3562,
+  "offers": 60,
+  "yoy": 8.9,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "271.800 €",
+    "sqm": "3.562 €",
+    "range": "3.000 – 3.859 €",
+    "n": 60
+   },
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "186.000 €",
+    "sqm": "3.357 €",
+    "range": "2.945 – 3.492 €",
+    "n": 35
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "438.600 €",
+    "sqm": "4.363 €",
+    "range": "3.097 – 5.533 €",
+    "n": 16
+   },
+   {
+    "type": "Apartamente cu 4+ camere",
+    "avg": "812.000 €",
+    "sqm": "3.611 €",
+    "range": "3.015 – 3.874 €",
+    "n": 6
+   },
+   {
+    "type": "Construite din 2010",
+    "avg": "399.600 €",
+    "sqm": "4.284 €",
+    "range": "3.321 – 4.962 €",
+    "n": 15
+   },
+   {
+    "type": "Construite până în 2009",
+    "avg": "181.200 €",
+    "sqm": "2.888 €",
+    "range": "2.630 – 3.160 €",
+    "n": 20
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2023",
+    "v": 2867
+   },
+   {
+    "name": "Ian. 2024",
+    "v": 2506
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 3127
+   },
+   {
+    "name": "Ian. 2026",
+    "v": 3270
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 3562
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "755 €/lună",
+    "n": 40
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "1.440 €/lună",
+    "n": 14
+   }
+  ]
+ },
+ "grivita": {
+  "avg": 2751,
+  "offers": 9,
+  "yoy": null,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "140.800 €",
+    "sqm": "2.751 €",
+    "range": "2.250 – 3.000 €",
+    "n": 9
+   },
+   {
+    "type": "Construite până în 2009",
+    "avg": "130.900 €",
+    "sqm": "2.576 €",
+    "range": "2.198 – 3.000 €",
+    "n": 8
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2024",
+    "v": 1428
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 1803
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 2751
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "615 €/lună",
+    "n": 7
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "660 €/lună",
+    "n": 5
+   }
+  ]
+ },
+ "pajura": {
+  "avg": 2481,
+  "offers": 14,
+  "yoy": 7.0,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "145.400 €",
+    "sqm": "2.481 €",
+    "range": "2.078 – 2.914 €",
+    "n": 14
+   },
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "115.500 €",
+    "sqm": "2.350 €",
+    "range": "2.078 – 2.554 €",
+    "n": 6
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "192.200 €",
+    "sqm": "2.473 €",
+    "range": "2.082 – 2.881 €",
+    "n": 6
+   },
+   {
+    "type": "Construite până în 2009",
+    "avg": "137.400 €",
+    "sqm": "2.489 €",
+    "range": "2.058 – 3.000 €",
+    "n": 13
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2024",
+    "v": 1665
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 1927
+   },
+   {
+    "name": "Ian. 2026",
+    "v": 2319
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 2481
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "515 €/lună",
+    "n": 12
+   }
+  ]
+ },
+ "sisesti": {
+  "avg": 2692,
+  "offers": 9,
+  "yoy": 10.2,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "243.300 €",
+    "sqm": "2.692 €",
+    "range": "2.292 – 2.799 €",
+    "n": 9
+   },
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "167.000 €",
+    "sqm": "2.630 €",
+    "range": "2.000 – 2.660 €",
+    "n": 5
+   },
+   {
+    "type": "Construite din 2010",
+    "avg": "232.500 €",
+    "sqm": "2.702 €",
+    "range": "2.347 – 2.632 €",
+    "n": 6
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2023",
+    "v": 2085
+   },
+   {
+    "name": "Ian. 2024",
+    "v": 2292
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 2458
+   },
+   {
+    "name": "Ian. 2026",
+    "v": 2443
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 2692
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "605 €/lună",
+    "n": 9
+   }
+  ]
+ },
+ "straulesti": {
+  "avg": 2275,
+  "offers": 15,
+  "yoy": null,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "179.000 €",
+    "sqm": "2.275 €",
+    "range": "1.826 – 2.593 €",
+    "n": 15
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2024",
+    "v": 1833
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 2271
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 2275
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "620 €/lună",
+    "n": 9
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "980 €/lună",
+    "n": 5
+   }
+  ]
+ },
+ "victoriei": {
+  "avg": 2615,
+  "offers": 17,
+  "yoy": -12.7,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "211.600 €",
+    "sqm": "2.615 €",
+    "range": "2.163 – 3.000 €",
+    "n": 17
+   },
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "122.800 €",
+    "sqm": "2.412 €",
+    "range": "2.077 – 2.750 €",
+    "n": 5
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "211.000 €",
+    "sqm": "2.556 €",
+    "range": "2.308 – 2.878 €",
+    "n": 6
+   },
+   {
+    "type": "Construite până în 2009",
+    "avg": "213.400 €",
+    "sqm": "2.597 €",
+    "range": "2.141 – 3.000 €",
+    "n": 16
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2023",
+    "v": 2342
+   },
+   {
+    "name": "Ian. 2024",
+    "v": 2601
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 2391
+   },
+   {
+    "name": "Ian. 2026",
+    "v": 2996
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 2615
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "805 €/lună",
+    "n": 10
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "910 €/lună",
+    "n": 10
+   }
+  ]
+ },
+ "bucurestii-noi": {
+  "avg": 2378,
+  "offers": 45,
+  "yoy": -0.2,
+  "rows": [
+   {
+    "type": "Apartamente, toate",
+    "avg": "138.300 €",
+    "sqm": "2.378 €",
+    "range": "2.132 – 2.598 €",
+    "n": 45
+   },
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "125.500 €",
+    "sqm": "2.345 €",
+    "range": "2.059 – 2.558 €",
+    "n": 28
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "201.400 €",
+    "sqm": "2.483 €",
+    "range": "2.277 – 2.640 €",
+    "n": 13
+   },
+   {
+    "type": "Construite din 2010",
+    "avg": "155.000 €",
+    "sqm": "2.491 €",
+    "range": "2.274 – 2.671 €",
+    "n": 27
+   },
+   {
+    "type": "Construite până în 2009",
+    "avg": "103.600 €",
+    "sqm": "2.197 €",
+    "range": "2.050 – 2.353 €",
+    "n": 13
+   },
+   {
+    "type": "Case și vile",
+    "avg": "308.700 €",
+    "sqm": "2.334 €",
+    "range": "1.456 – 2.871 €",
+    "n": 15
+   }
+  ],
+  "history": [
+   {
+    "name": "Ian. 2023",
+    "v": 1956
+   },
+   {
+    "name": "Ian. 2024",
+    "v": 1947
+   },
+   {
+    "name": "Ian. 2025",
+    "v": 2213
+   },
+   {
+    "name": "Ian. 2026",
+    "v": 2382
+   },
+   {
+    "name": "Ian. 2027",
+    "v": 2378
+   }
+  ],
+  "rent": [
+   {
+    "type": "Apartamente cu 2 camere",
+    "avg": "645 €/lună",
+    "n": 34
+   },
+   {
+    "type": "Apartamente cu 3 camere",
+    "avg": "720 €/lună",
+    "n": 8
+   }
+  ]
+ }
+}

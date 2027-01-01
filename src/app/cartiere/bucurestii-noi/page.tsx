@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import "@/styles/cartier.css";
 import ContactForm from "@/components/ContactForm";
+import { Bars, Lines } from "@/components/GuideParts";
 import JsonLd from "@/components/JsonLd";
 import PropertyCard from "@/components/PropertyCard";
 import SectionTitle from "@/components/SectionTitle";
@@ -17,29 +18,6 @@ export const metadata: Metadata = {
   description:
     "Ghidul cartierului Bucureștii Noi, Sector 1: prețurile din ianuarie 2027, cele patru stații de metrou, Parcul Bazilescu, școli și ce verifici înainte să vinzi.",
 };
-
-const ro = (n: number, digits = 0) =>
-  n.toLocaleString("ro-RO", { minimumFractionDigits: digits, maximumFractionDigits: digits, useGrouping: "always" } as Intl.NumberFormatOptions);
-
-/** Bare orizontale cu valoarea scrisă pe fiecare rând. */
-function Bars({ rows, unit, digits }: { rows: { name: string; v: number; hi?: boolean }[]; unit: string; digits?: number }) {
-  const max = Math.max(...rows.map((r) => r.v));
-  return (
-    <ul className="ct-bars">
-      {rows.map((r) => (
-        <li key={r.name} className={r.hi ? "hi" : undefined}>
-          <span>{r.name}</span>
-          <i aria-hidden="true">
-            <i style={{ width: `${(r.v / max) * 100}%` }} />
-          </i>
-          <b>
-            {ro(r.v, digits)} {unit}
-          </b>
-        </li>
-      ))}
-    </ul>
-  );
-}
 
 export default function BucurestiiNoiPage() {
   // Apare doar când există proprietăți din cartier în /admin.
@@ -66,8 +44,7 @@ export default function BucurestiiNoiPage() {
             Bucureștii Noi, <em>ghidul cartierului</em>
           </h1>
           <p>
-            Un cartier cu străzi drepte, case cu curte și un parc în mijloc, construit de la zero pe o moșie din
-            nord-vestul Bucureștiului.
+            Străzi drepte, case cu curte și un parc în mijloc, pe o fostă moșie din nord-vestul Bucureștiului.
           </p>
         </div>
       </section>
@@ -146,8 +123,12 @@ export default function BucurestiiNoiPage() {
             ))}
           </div>
           <p className="ct-note">
-            În ultimii ani s-a construit mult și între casele vechi. În ianuarie 2027, 27 din cele 45 de apartamente
-            scoase la vânzare erau în clădiri din 2010 sau mai noi.
+            <Lines
+              text={[
+                "În ultimii ani s-a construit mult și între casele vechi.",
+                "În ianuarie 2027, 27 din cele 45 de apartamente scoase la vânzare erau în clădiri din 2010 sau mai noi.",
+              ]}
+            />
           </p>
         </div>
       </section>
@@ -248,7 +229,12 @@ export default function BucurestiiNoiPage() {
             ))}
           </div>
           <p className="ct-note">
-            Lista nu este completă. Circumscripția școlară depinde de adresă, așa că verific-o la Inspectoratul Școlar.
+            <Lines
+              text={[
+                "Lista nu este completă.",
+                "Circumscripția școlară depinde de adresă, așa că verific-o la Inspectoratul Școlar.",
+              ]}
+            />
           </p>
         </div>
       </section>
@@ -294,9 +280,13 @@ export default function BucurestiiNoiPage() {
             </div>
           </div>
           <p className="ct-src">
-            Conform oferteimobiliare.ro, ianuarie 2027. Sunt prețuri cerute în anunțuri, nu prețuri de tranzacție.
-            Prețul final este de obicei mai mic. Cu puține oferte pe fiecare tip, mediile se pot mișca mult de la o
-            lună la alta.
+            <Lines
+              text={[
+                "Conform oferteimobiliare.ro, ianuarie 2027.",
+                "Sunt prețuri cerute în anunțuri, nu prețuri de tranzacție. Prețul final este de obicei mai mic.",
+                "Cu puține oferte pe fiecare tip, mediile se pot mișca mult de la o lună la alta.",
+              ]}
+            />
           </p>
         </div>
       </section>
