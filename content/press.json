@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "title": "Paradoxul agentului imobiliar începător",
+      "kind": "Video",
+      "source": "Meet #18, imopedia",
+      "url": "https://www.youtube.com/watch?v=Re_IDGbNEec",
+      "image": "/images/media-meet-18.jpg"
+    },
+    {
+      "title": "Alice în țara minunilor... imobiliare",
+      "kind": "Interviu",
+      "source": "imopedia.ro, 2019",
+      "url": "https://www.imopedia.ro/stiri-imobiliare/alice-in-tara-minunilor-imobiliare-24692",
+      "image": "/images/media-imopedia-2019.jpg"
+    },
+    {
+      "title": "Femei de succes în imobiliare: un pariu câștigat",
+      "kind": "Articol",
+      "source": "Imobiliare.ro HUB, 2018",
+      "url": "https://hub.imobiliare.ro/profesionist-in-imobiliare/femei-de-succes/femei-de-succes-in-imobiliare-cariera-in-real-estate-un-pariu-castigat-de-cand-am-intrat-in-imobiliare-perspectiva-mea-asupra-lumii-s-a-schimbat-substantial/",
+      "image": "/images/media-imobiliare-hub-2018.jpg"
+    }
+  ]
+}
