@@ -69,48 +69,6 @@
       "id": "straulesti-nou",
       "image": "",
       "exclusive": true
-    },
-    {
-      "baths": 1,
-      "price": "132.000 €",
-      "surface": 66,
-      "neighborhood": "bucurestii-noi",
-      "status": "vandut",
-      "zeroCommission": false,
-      "location": "București, Bucureștii Noi",
-      "title": "Bucureștii Noi – apartament 3 camere",
-      "rooms": 3,
-      "id": "sold-bucurestii-noi",
-      "image": "",
-      "exclusive": true
-    },
-    {
-      "baths": 1,
-      "price": "104.000 €",
-      "surface": 52,
-      "neighborhood": "1-mai",
-      "status": "vandut",
-      "zeroCommission": false,
-      "location": "București, 1 Mai",
-      "title": "1 Mai – apartament 2 camere",
-      "rooms": 2,
-      "id": "sold-1-mai",
-      "image": "",
-      "exclusive": true
-    },
-    {
-      "baths": 3,
-      "price": "410.000 €",
-      "surface": 210,
-      "neighborhood": "domenii",
-      "status": "vandut",
-      "zeroCommission": false,
-      "location": "București, Domenii",
-      "title": "Domenii – vilă cu grădină",
-      "rooms": 5,
-      "id": "sold-domenii",
-      "image": "/images/63a19bce-b6a2-4f94-b758-54572869d21a.jpeg",
-      "exclusive": true
     }
   ]
 }

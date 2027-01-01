@@ -9,6 +9,7 @@ const statusLabel: Record<Property["status"], string> = {
 };
 
 export default function PropertyCard({ property }: { property: Property }) {
+  const hasMeta = property.rooms > 0 || property.baths > 0 || property.surface > 0 || property.price;
   return (
     <article className="property-card">
       <div className="property-media">
@@ -29,24 +30,28 @@ export default function PropertyCard({ property }: { property: Property }) {
           <IconPin style={{ width: 15, height: 15 }} />
           {property.location}
         </div>
-        <div className="property-meta">
-          <div className="property-specs">
-            {property.rooms > 0 && (
-              <span>
-                <IconBed style={{ width: 16, height: 16 }} /> {property.rooms} cam.
-              </span>
-            )}
-            {property.baths > 0 && (
-              <span>
-                <IconBath style={{ width: 16, height: 16 }} /> {property.baths} băi
-              </span>
-            )}
-            <span>
-              <IconRuler style={{ width: 16, height: 16 }} /> {property.surface} m²
-            </span>
+        {hasMeta && (
+          <div className="property-meta">
+            <div className="property-specs">
+              {property.rooms > 0 && (
+                <span>
+                  <IconBed style={{ width: 16, height: 16 }} /> {property.rooms} cam.
+                </span>
+              )}
+              {property.baths > 0 && (
+                <span>
+                  <IconBath style={{ width: 16, height: 16 }} /> {property.baths} băi
+                </span>
+              )}
+              {property.surface > 0 && (
+                <span>
+                  <IconRuler style={{ width: 16, height: 16 }} /> {property.surface} m²
+                </span>
+              )}
+            </div>
+            {property.price && <div className="property-price">{property.price}</div>}
           </div>
-          <div className="property-price">{property.price}</div>
-        </div>
+        )}
       </div>
     </article>
   );
