@@ -1232,14 +1232,22 @@ p {
 }
 
 /* ---------- Page hero (interior) ---------- */
-/* Începutul închis al paginilor urcă sub meniul transparent. */
+/* Începutul închis al paginilor urcă sub meniul transparent. Are fundalul pozei de pe prima
+   pagină, fără portret; umbra ține textul și meniul lizibile. */
 .page-hero,
-.ab-hero,
+.section.ab-hero,
 .story-hero {
   margin-top: calc(-1 * var(--header-h));
 }
+.page-hero,
+.section.ab-hero,
+.story-hero,
+.page-bar {
+  background:
+    linear-gradient(rgba(10, 10, 14, 0.45), var(--hero-fade, rgba(10, 10, 14, 0.3))),
+    url("/images/fundal-antet.jpg") 50% 30% / cover var(--navy);
+}
 .page-hero {
-  background: var(--navy);
   color: #fff;
   padding: calc(var(--header-h) + 70px) 0 64px;
 }
@@ -1483,7 +1491,6 @@ p {
 .page-bar {
   height: var(--header-h);
   margin-top: calc(-1 * var(--header-h));
-  background: var(--navy);
 }
 .faq-page h1 {
   margin: 0 0 40px;
@@ -2002,7 +2009,8 @@ p {
   font-size: 0.95rem;
 }
 .story-hero {
-  background: var(--night);
+  /* Se pierde în noaptea de sub el, fără margine vizibilă. */
+  --hero-fade: var(--night);
   color: #dcdcdc;
   padding: calc(var(--header-h) + clamp(56px, 9vw, 110px)) 0 clamp(32px, 5vw, 64px);
 }
