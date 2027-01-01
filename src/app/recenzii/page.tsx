@@ -13,7 +13,6 @@ export default function RecenziiPage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Despre</div>
           <h1>Recenzii</h1>
           <p>Ce spun oamenii cu care am lucrat.</p>
         </div>

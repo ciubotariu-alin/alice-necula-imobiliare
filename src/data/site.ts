@@ -55,6 +55,7 @@ export const nav: NavItem[] = [
     href: "/proprietari",
     children: [
       { label: "Vinde casa", href: "/proprietari" },
+      { label: "Servicii", href: "/servicii" },
       { label: "Evaluare gratuită", href: "/#evaluare" },
       { label: "Experiența clientului", href: "/experienta-de-vanzare" },
     ],
@@ -93,7 +94,7 @@ export const footerNav: NavLink[] = [
   { label: "Vinde casa", href: "/proprietari" },
   { label: "Evaluare gratuită", href: "/#evaluare" },
   { label: "Experiența clientului", href: "/experienta-de-vanzare" },
-  { label: "Servicii proprietari", href: "/servicii" },
+  { label: "Servicii", href: "/servicii" },
   { label: "Proprietăți", href: "/portofoliu" },
   { label: "Despre Alice", href: "/despre" },
   { label: "Poveștile clienților", href: "/povestile-clientilor" },

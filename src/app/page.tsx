@@ -2,7 +2,7 @@ import Link from "next/link";
 import { site } from "@/data/site";
 import { neighborhoods } from "@/data/neighborhoods";
 import { listedProperties, soldProperties } from "@/data/properties";
-import { socialIcons, IconPlay, IconHouse } from "@/components/icons";
+import { socialIcons, IconHouse } from "@/components/icons";
 import Placeholder from "@/components/Placeholder";
 import videosData from "../../content/videos.json";
 import media from "../../content/media.json";
@@ -21,7 +21,11 @@ const features = [
   { title: "Amarant & cuișoare", sub: "Blog · chestii imobiliare", href: "/blog", variant: "accent" as const, img: media.featureBlog },
 ];
 
-const videos = videosData.items;
+// Un video fără link valid în CMS nu apare pe site.
+const videos = videosData.items.flatMap((v) => {
+  const embed = videoEmbed(v.url);
+  return embed ? [{ ...v, embed }] : [];
+});
 
 export default function HomePage() {
   return (
@@ -119,7 +123,6 @@ export default function HomePage() {
               <SectionTitle
                 eyebrow="Despre mine"
                 title="Construiesc relații, nu doar tranzacții"
-                plain
               />
               <p>
                 Greu de găsit un agent imobiliar mai receptiv și mai dedicat în slujba
@@ -148,61 +151,21 @@ export default function HomePage() {
             eyebrow="Video"
             title="Rezultatele încep cu valorile"
             center
-            plain
           />
           <div className="video-grid">
-            <div className="video-card big">
-              {(() => {
-                const e = videoEmbed(videos[0]?.url);
-                return e ? (
-                  <div className={`video-embed${e.portrait ? " portrait" : ""}`}>
-                    <iframe
-                      src={e.src}
-                      title={videos[0].label}
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                    />
-                  </div>
-                ) : (
-                  <div className="ph navy" style={{ position: "relative", height: "100%", borderRadius: "var(--radius)", display: "grid", placeItems: "center", minHeight: 300 }}>
-                    <div className="play-badge">
-                      <IconPlay />
-                    </div>
-                    <div className="ph-label" style={{ position: "absolute", bottom: 16, left: 18 }}>
-                      {videos[0]?.label}
-                    </div>
-                  </div>
-                );
-              })()}
-            </div>
-            <div className="video-side">
-              {videos.slice(1).map((v) => {
-                const e = videoEmbed(v.url);
-                return (
-                  <div className="video-card" key={v.label}>
-                    {e ? (
-                      <div className={`video-embed${e.portrait ? " portrait" : ""}`}>
-                        <iframe
-                          src={e.src}
-                          title={v.label}
-                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                          allowFullScreen
-                        />
-                      </div>
-                    ) : (
-                      <div className="ph" style={{ position: "relative", aspectRatio: "16 / 9", borderRadius: "var(--radius)", display: "grid", placeItems: "center" }}>
-                        <div className="play-badge">
-                          <IconPlay />
-                        </div>
-                      </div>
-                    )}
-                    <div className="vc-label" style={{ color: "#e6e6e6" }}>
-                      {v.label}
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
+            {videos.map((v) => (
+              <div className="video-card" key={v.label}>
+                <div className={`video-embed${v.embed.portrait ? " portrait" : ""}`}>
+                  <iframe
+                    src={v.embed.src}
+                    title={v.label}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  />
+                </div>
+                <div className="vc-label">{v.label}</div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -211,8 +174,8 @@ export default function HomePage() {
       <section className="section">
         <div className="container">
           <div className="center head-block">
-            <h2 className="section-title plain">
-              Folosește avantajul <strong style={{ color: "var(--accent-dark)" }}>{site.name}</strong> pentru tranzacția ta
+            <h2 className="section-title">
+              Folosește avantajul <em>{site.name}</em> pentru tranzacția ta
             </h2>
             <p className="lead" style={{ fontStyle: "italic" }}>
               Încredere confirmată de clienți reali.
@@ -293,14 +256,13 @@ export default function HomePage() {
               eyebrow="Întrebări frecvente"
               title="Ce vor să știe vânzătorii"
               center
-              plain
             />
           </div>
-          <div className="faq">
-            {faqs.map((f) => (
-              <details key={f.q}>
+          <div className="faq-lines narrow">
+            {faqs.map((f, i) => (
+              <details key={f.q} open={i === 0}>
                 <summary>{f.q}</summary>
-                <p className="faq-a">{f.a}</p>
+                <p>{f.a}</p>
               </details>
             ))}
           </div>
@@ -315,7 +277,6 @@ export default function HomePage() {
               <SectionTitle
                 eyebrow="Evaluare gratuită"
                 title={<>Cât valorează casa ta în 2027?</>}
-                plain
               />
               <p className="lead">Vânzarea începe cu o conversație.</p>
               <p>

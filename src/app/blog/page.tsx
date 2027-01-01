@@ -16,7 +16,6 @@ export default function BlogPage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Despre</div>
           <h1>Blog</h1>
           <p>Amarant &amp; cuișoare: chestii imobiliare pe înțelesul tuturor — din experiența reală a pieței.</p>
         </div>

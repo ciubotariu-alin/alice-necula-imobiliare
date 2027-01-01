@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SectionTitle from "@/components/SectionTitle";
 import ContactForm from "@/components/ContactForm";
+import Stats from "@/components/Stats";
+import { getReviews } from "@/lib/googleReviews";
 import { exclusiveReasons } from "@/data/services";
 
 export const metadata: Metadata = {
@@ -18,20 +20,26 @@ const steps = [
   { n: "04", t: "Negociere & tranzacție", d: "Îți apăr interesele până la închiderea organizată a vânzării." },
 ];
 
-export default function ProprietariPage() {
+export default async function ProprietariPage() {
+  const { rating, total } = await getReviews();
   return (
     <>
-      <section className="page-hero">
+      <section className="page-hero with-stats">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Vinzi</div>
-          <h1>Vinde casa</h1>
-          <p>
-            Vinzi cu un specialist doar de partea ta.{" "}
-            Vânzarea locuinței este una dintre cele mai mari decizii din viața ta. Merită
-            reprezentare exclusivă, fără conflict de interese.
+          <h1>
+            Vinde casa în <em>București Nord, <span className="nowrap">Sector 1</span></em>
+          </h1>
+          <p>Vinzi cu un specialist doar de partea ta.</p>
+          <p className="hero-note">
+            Vânzarea locuinței este una dintre cele mai mari decizii din viața ta.{" "}
+            <span>Merită reprezentare personală, fără conflict de interese.</span>
           </p>
         </div>
       </section>
+
+      <div className="container">
+        <Stats rating={rating} total={total} />
+      </div>
 
       <section className="section">
         <div className="container">
@@ -76,7 +84,7 @@ export default function ProprietariPage() {
         <div className="container">
           <div className="split split-wide">
             <div>
-              <SectionTitle eyebrow="Fără obligații" title="Solicită o evaluare" plain />
+              <SectionTitle eyebrow="Fără obligații" title="Solicită o evaluare" />
               <p className="lead">Vânzarea începe cu o conversație.</p>
               <p>Spune-mi câteva detalii despre proprietate și îți răspund cu primii pași.</p>
             </div>

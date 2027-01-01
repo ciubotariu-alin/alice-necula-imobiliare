@@ -16,8 +16,7 @@ export default function ContactPage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Contact</div>
-          <h1>Vânzarea începe cu o conversație</h1>
+          <h1>Vânzarea începe cu <em>o conversație</em></h1>
           <p>Scrie-mi câteva detalii despre proprietatea ta și îți răspund cu primii pași.</p>
         </div>
       </section>
@@ -26,7 +25,7 @@ export default function ContactPage() {
         <div className="container">
           <div className="split split-contact">
             <div>
-              <SectionTitle eyebrow="Date de contact" title="Vorbește cu Alice" plain />
+              <SectionTitle eyebrow="Date de contact" title="Vorbește cu Alice" />
               <div style={{ display: "grid", gap: 18, marginTop: 8 }}>
                 <a href={`mailto:${site.email}`} className="panel" style={{ display: "flex", gap: 14, alignItems: "center" }}>
                   <span className="num-badge" style={{ width: 44, height: 44 }}>
@@ -82,7 +81,7 @@ export default function ContactPage() {
               </div>
             </div>
             <div className="panel">
-              <SectionTitle eyebrow="Formular" title="Solicită o evaluare" plain />
+              <SectionTitle eyebrow="Formular" title="Solicită o evaluare" />
               <ContactForm />
             </div>
           </div>
