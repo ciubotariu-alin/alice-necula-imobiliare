@@ -138,7 +138,6 @@ p {
   background: var(--bg-soft);
 }
 .section.navy {
-  background: var(--navy);
   color: #e6e6e6;
 }
 .section.navy h1,
@@ -1176,7 +1175,6 @@ p {
 
 /* ---------- CTA band ---------- */
 .cta-band {
-  background: var(--navy);
   color: #fff;
   border-radius: var(--radius);
   padding: 48px;
@@ -1189,7 +1187,10 @@ p {
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
-  background: #0c0c0c;
+  /* Același fundal ca la antete, cu umbra puțin mai tare: textul e mai mic. */
+  background:
+    linear-gradient(rgba(10, 10, 14, 0.45), rgba(10, 10, 14, 0.6)),
+    url("/images/fundal-antet.jpg") 50% 30% / cover var(--navy);
   color: #c2c2c2;
   padding: 56px 0 26px;
   font-size: 0.9rem;
@@ -1228,21 +1229,22 @@ p {
   gap: 16px;
   flex-wrap: wrap;
   font-size: 0.8rem;
-  color: #969696;
+  color: #b8b8b8;
 }
 
 /* ---------- Page hero (interior) ---------- */
-/* Începutul închis al paginilor urcă sub meniul transparent. Are fundalul pozei de pe prima
-   pagină, fără portret; umbra ține textul și meniul lizibile. */
+/* Începutul închis al paginilor urcă sub meniul transparent. */
 .page-hero,
 .section.ab-hero,
 .story-hero {
   margin-top: calc(-1 * var(--header-h));
 }
+/* Zonele închise au fundalul pozei de pe prima pagină, fără portret; umbra ține textul lizibil. */
 .page-hero,
-.section.ab-hero,
+.section.navy,
 .story-hero,
-.page-bar {
+.page-bar,
+.cta-band {
   background:
     linear-gradient(rgba(10, 10, 14, 0.45), var(--hero-fade, rgba(10, 10, 14, 0.3))),
     url("/images/fundal-antet.jpg") 50% 30% / cover var(--navy);
