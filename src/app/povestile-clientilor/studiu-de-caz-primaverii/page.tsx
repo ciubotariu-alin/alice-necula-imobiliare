@@ -37,7 +37,7 @@ export default function CaseStudyPage() {
 
       <section className="section">
         <div className="container">
-          <h2 className="section-title plain center">Vânzarea, în cifre</h2>
+          <h2 className="section-title center">Vânzarea, în cifre</h2>
           <dl className="story-facts">
             {storyFacts.map((f) => (
               <div key={f.label}>
@@ -57,7 +57,7 @@ export default function CaseStudyPage() {
 
       <section className="section alt">
         <div className="container center">
-          <h2 className="section-title plain">Ce poveste are casa ta?</h2>
+          <h2 className="section-title">Ce poveste are casa ta?</h2>
           <p className="lead">Începe la fel: cu o conversație.</p>
           <div style={{ display: "flex", gap: 14, justifyContent: "center", flexWrap: "wrap", marginTop: 24 }}>
             <Link href="/#evaluare" className="btn btn-primary">Evaluare gratuită</Link>

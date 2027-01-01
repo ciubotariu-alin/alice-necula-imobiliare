@@ -17,7 +17,6 @@ export default function PortofoliuPage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Zona de nord</div>
           <h1>Proprietăți</h1>
           <p>Proprietăți listate exclusiv, tranzacții finalizate și zonele pe care le cunosc în detaliu.</p>
         </div>

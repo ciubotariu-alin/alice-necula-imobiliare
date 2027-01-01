@@ -14,8 +14,7 @@ export default function Page() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Proprietăți</div>
-          <h1>Proprietăți active</h1>
+          <h1>Proprietăți <em>active</em></h1>
           <p>Casele și apartamentele pe care le reprezint exclusiv în acest moment.</p>
         </div>
       </section>

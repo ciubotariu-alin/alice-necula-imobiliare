@@ -41,14 +41,6 @@ export function IconTiktok(props: IconProps) {
   );
 }
 
-export function IconPlay(props: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-      <path d="M8 5v14l11-7z" />
-    </svg>
-  );
-}
-
 export function IconPin(props: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} {...props}>

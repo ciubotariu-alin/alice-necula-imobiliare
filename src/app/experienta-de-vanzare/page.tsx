@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { IconPlay } from "@/components/icons";
 import { experienceIntro, experienceSteps } from "@/data/experience";
 import { whyHireMe, financialOffer } from "@/data/services";
 import SectionTitle from "@/components/SectionTitle";
@@ -17,11 +16,10 @@ export default function ExperiencePage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Vinzi</div>
-          <h1>Experiența clientului</h1>
-          <p style={{ letterSpacing: "0.06em", textTransform: "uppercase", fontSize: "0.82rem" }}>
-            Consultanță · Strategie · Planificare · Implementare · Promovare · Coordonare ·
-            Negociere · Vânzare
+          <h1>Experiența <em>clientului</em></h1>
+          <p>
+            Consultanță&nbsp;· Strategie&nbsp;· Planificare&nbsp;· Implementare&nbsp;· Promovare&nbsp;· Coordonare&nbsp;·
+            Negociere&nbsp;· Vânzare
           </p>
         </div>
       </section>
@@ -32,12 +30,6 @@ export default function ExperiencePage() {
             className="panel"
             style={{ display: "flex", gap: 16, alignItems: "center", marginBottom: 32 }}
           >
-            <span
-              className="play-badge"
-              style={{ width: 48, height: 48, background: "var(--cream)", flex: "none" }}
-            >
-              <IconPlay style={{ color: "var(--accent-dark)" }} />
-            </span>
             <p style={{ margin: 0, fontStyle: "italic", color: "var(--navy)" }}>
               „Dacă nu știi încotro, orice drum te va duce acolo.”
             </p>
@@ -66,7 +58,7 @@ export default function ExperiencePage() {
         <div className="container">
           <div className="grid grid-2" style={{ alignItems: "start", gap: 48 }}>
             <div>
-              <SectionTitle eyebrow="Angajament" title="Pentru ce mă angajezi" plain />
+              <SectionTitle eyebrow="Angajament" title="Pentru ce mă angajezi" />
               <ul className="check-list">
                 {whyHireMe.map((item) => (
                   <li key={item}>{item}</li>
@@ -74,7 +66,7 @@ export default function ExperiencePage() {
               </ul>
             </div>
             <div className="panel accent">
-              <SectionTitle eyebrow="Transparent" title="Oferta financiară" plain />
+              <SectionTitle eyebrow="Transparent" title="Oferta financiară" />
               <ul className="check-list">
                 {financialOffer.map((item) => (
                   <li key={item}>{item}</li>

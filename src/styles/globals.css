@@ -171,14 +171,16 @@ p {
 }
 
 .section-title {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 400;
+  line-height: 1.12;
+  text-wrap: balance;
 }
-.section-title.plain {
-  text-transform: none;
+.section-title em {
+  color: var(--accent);
+}
+.panel .section-title {
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
 }
 
 .lead {
@@ -729,10 +731,7 @@ p {
 .video-grid {
   display: grid;
   grid-template-columns: 1.6fr 1fr;
-  gap: 20px;
-}
-.video-side {
-  display: grid;
+  align-items: center;
   gap: 20px;
 }
 .video-embed {
@@ -757,36 +756,13 @@ p {
   max-width: 330px;
   margin-inline: auto;
 }
-.video-card .ph {
-  aspect-ratio: 16 / 9;
-  border-radius: var(--radius);
-  cursor: pointer;
-}
-.video-card.big .ph {
-  aspect-ratio: 16 / 10;
-  height: 100%;
-}
 .video-card .vc-label {
   margin-top: 10px;
   font-weight: 700;
-  color: var(--navy);
+  color: #e6e6e6;
   font-size: 0.9rem;
   letter-spacing: 0.04em;
-}
-.play-badge {
-  width: 60px;
-  height: 60px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.9);
-  display: grid;
-  place-items: center;
-  box-shadow: var(--shadow);
-}
-.play-badge svg {
-  width: 24px;
-  height: 24px;
-  color: var(--navy);
-  margin-left: 3px;
+  text-align: center;
 }
 
 /* ---------- Reviews ---------- */
@@ -1259,20 +1235,36 @@ p {
 .page-hero {
   background: var(--navy);
   color: #fff;
-  padding: calc(var(--header-h) + 70px) 0 60px;
-  text-align: center;
+  padding: calc(var(--header-h) + 70px) 0 64px;
 }
 .page-hero h1 {
+  margin-bottom: 20px;
   color: #fff;
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 5vw, 3rem);
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
+  font-size: clamp(2.6rem, 5.2vw, 4.2rem);
+  font-weight: 400;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+.page-hero h1 em {
+  color: var(--accent-light);
 }
 .page-hero p {
-  color: #d0d0d0;
-  max-width: 720px;
-  margin: 0 auto;
+  max-width: 940px;
+  margin: 0;
+  font-size: 1.4rem;
+  text-wrap: balance;
+}
+/* Al doilea rând de text, mai mic, cu fiecare propoziție pe rândul ei */
+.page-hero .hero-note {
+  margin-top: 14px;
+  font-size: 1.15rem;
+}
+.hero-note span {
+  display: block;
+}
+/* Loc pentru cifrele așezate peste marginea de jos */
+.page-hero.with-stats {
+  padding-bottom: 138px;
 }
 
 .prose {
@@ -1489,9 +1481,17 @@ p {
 }
 .faq-page h1 {
   margin: 0 0 40px;
-  font-size: clamp(2rem, 4.4vw, 3.2rem);
-  line-height: 1.15;
+  font-size: clamp(2.4rem, 5.2vw, 4.2rem);
+  font-weight: 400;
+  line-height: 1.1;
   text-wrap: balance;
+}
+.faq-lines.narrow {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.ab-narrow .faq-lines {
+  margin-top: 36px;
 }
 .faq-lines details {
   border-top: 1px solid #dadada;
@@ -1777,48 +1777,6 @@ p {
 }
 .ab-accent span {
   display: block;
-}
-.ab-details {
-  border-top: 1px solid var(--navy);
-}
-.ab-details details {
-  border-bottom: 1px solid var(--line);
-}
-.ab-details summary {
-  display: flex;
-  gap: 18px;
-  padding: 18px 0;
-  color: var(--navy);
-  font-size: 1.3rem;
-  cursor: pointer;
-  list-style: none;
-}
-.ab-details summary::-webkit-details-marker {
-  display: none;
-}
-.ab-details summary::after {
-  content: "+";
-  margin-left: auto;
-  color: var(--accent);
-}
-.ab-details details[open] summary::after {
-  content: "–";
-}
-.ab-details.numbered {
-  counter-reset: q;
-  margin-top: 36px;
-}
-.ab-details.numbered summary::before {
-  counter-increment: q;
-  content: counter(q, decimal-leading-zero);
-  width: 26px;
-  flex: none;
-  color: var(--accent);
-}
-.ab-details.numbered p {
-  margin: 0;
-  padding: 0 0 20px 44px;
-  font-size: 1.1rem;
 }
 .ab-narrow {
   max-width: 900px;

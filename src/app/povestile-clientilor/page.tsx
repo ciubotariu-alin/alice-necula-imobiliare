@@ -12,8 +12,7 @@ export default function PovestiPage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Despre</div>
-          <h1>Poveștile clienților</h1>
+          <h1>Poveștile <em>clienților</em></h1>
           <p>În spatele fiecărei vânzări sunt niște oameni care merg mai departe.</p>
         </div>
       </section>

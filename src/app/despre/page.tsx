@@ -5,6 +5,7 @@ import { site } from "@/data/site";
 import { career, personally, aboutFaqs, specializations } from "@/data/career";
 import { getReviews } from "@/lib/googleReviews";
 import Reviews from "@/components/Reviews";
+import Stats from "@/components/Stats";
 import ContactForm from "@/components/ContactForm";
 import media from "../../../content/media.json";
 
@@ -14,13 +15,6 @@ export const metadata: Metadata = {
   description:
     "Alice Necula — agent imobiliar cu peste 12 ani de experiență. Reprezint exclusiv proprietarii care vând case și apartamente în Sectorul 1 și în nordul Bucureștiului.",
 };
-
-const buildStats = (rating: number, total: number) => [
-  { value: `${site.yearsExperience}+`, label: "ani de experiență", note: "în imobiliare, din 2014" },
-  { value: "16 M€+", label: "volum tranzacționat", note: `din ${site.sinceYear}` },
-  { value: `${rating.toFixed(1)}★`, label: `${total} recenzii Google`, note: "de la clienți reali" },
-  { value: "100%", label: "reprezentare exclusivă", note: "doar pentru vânzători" },
-];
 
 const values = [
   {
@@ -49,7 +43,6 @@ function Title({ label, children }: { label: string; children: ReactNode }) {
 
 export default async function DesprePage() {
   const { rating, total } = await getReviews();
-  const stats = buildStats(rating, total);
 
   return (
     <div className="ab">
@@ -72,15 +65,7 @@ export default async function DesprePage() {
       </section>
 
       <div className="container">
-        <ul className="ab-stats">
-          {stats.map((s) => (
-            <li key={s.label}>
-              <b>{s.value}</b>
-              <span>{s.label}</span>
-              <small>{s.note}</small>
-            </li>
-          ))}
-        </ul>
+        <Stats rating={rating} total={total} />
       </div>
 
       <section className="section">
@@ -218,7 +203,7 @@ export default async function DesprePage() {
           <Title label="Întrebări">
             Ce mă întreabă <em>proprietarii</em>
           </Title>
-          <div className="ab-details numbered">
+          <div className="faq-lines">
             {aboutFaqs.map((f, i) => (
               <details key={f.q} open={i === 0}>
                 <summary>{f.q}</summary>
