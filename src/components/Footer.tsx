@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { footerNav, site } from "@/data/site";
-import { neighborhoods } from "@/data/neighborhoods";
+import { hoodHref, neighborhoods } from "@/data/neighborhoods";
 import { socialIcons } from "./icons";
 
 export default function Footer() {
@@ -61,7 +61,7 @@ export default function Footer() {
             <ul className="footer-links">
               {neighborhoods.slice(0, 6).map((h) => (
                 <li key={h.slug}>
-                  <Link href={`/portofoliu#${h.slug}`}>{h.name}</Link>
+                  <Link href={hoodHref(h.slug)}>{h.name}</Link>
                 </li>
               ))}
             </ul>

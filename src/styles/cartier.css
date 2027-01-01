@@ -1,0 +1,373 @@
+/* Ghidurile de cartier (/cartiere/…). Culorile și fonturile vin din globals.css. */
+.ct [id] {
+  scroll-margin-top: 64px;
+}
+.ct h3 {
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+.ct figure {
+  margin: 0;
+}
+.ct figure img {
+  width: 100%;
+  border-radius: var(--radius);
+}
+.ct figcaption,
+.ct-src,
+.ct-note {
+  color: var(--muted);
+  font-size: 1rem;
+}
+.ct figcaption {
+  margin-top: 10px;
+}
+.ct-note {
+  max-width: 70ch;
+  margin: 32px 0 0;
+}
+.ct-src {
+  max-width: 80ch;
+  margin: 20px 0 0;
+}
+.ct-text {
+  max-width: 62ch;
+  font-size: 1.15rem;
+}
+.ct-link {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Antet cu poza parcului; umbra ține textul alb lizibil. */
+.ct-hero {
+  position: relative;
+  isolation: isolate;
+  padding-top: calc(var(--header-h) + 130px);
+  background: var(--navy);
+}
+.ct-hero img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ct-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(rgba(10, 10, 14, 0.55), rgba(10, 10, 14, 0.62));
+}
+.ct-hero p {
+  max-width: 720px;
+}
+
+.ct-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 26px;
+  margin-top: 30px;
+}
+.ct-toc a {
+  padding: 8px 0;
+  color: var(--accent-dark);
+  font-size: 1.1rem;
+}
+.ct-toc a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.ct-two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px clamp(32px, 6vw, 80px);
+  align-items: start;
+}
+/* Textul și „Pe scurt” în stânga, videoclipul vertical în dreapta; pe telefon, videoclipul vine după text. */
+.ct-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  grid-template-rows: auto 1fr;
+  gap: 24px clamp(32px, 8vw, 110px);
+  align-items: start;
+}
+.ct-intro .head-block {
+  margin-bottom: 24px;
+}
+.ct-video {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+.ct-video .press-media {
+  aspect-ratio: 9 / 16;
+}
+.ct-two .head-block {
+  margin-bottom: 24px;
+}
+.ct-history {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+}
+
+.ct-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 16px;
+}
+.ct-card small,
+.ct-projects small {
+  color: var(--accent-dark);
+  font-size: 1.05rem;
+}
+.ct-card h3 {
+  margin: 2px 0 8px;
+}
+.ct-card p {
+  margin: 0;
+}
+
+.ct-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ct-timeline li {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 18px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.ct-timeline b {
+  color: var(--accent-dark);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+.ct-timeline p {
+  margin: 0;
+}
+
+.ct-metro {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+}
+.ct-metro li {
+  position: relative;
+  padding: 0 0 22px 34px;
+}
+.ct-metro li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  z-index: 1;
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--accent);
+  border-radius: 50%;
+  background: #fff;
+}
+.ct-metro li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 14px;
+  bottom: -8px;
+  width: 2px;
+  background: var(--accent);
+}
+.ct-metro b {
+  display: block;
+  color: var(--navy);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.ct-metro span {
+  color: var(--muted);
+}
+
+.ct-bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ct-bars li {
+  display: grid;
+  grid-template-columns: 168px minmax(0, 1fr) 74px;
+  gap: 12px;
+  align-items: center;
+  padding: 5px 0;
+  line-height: 1.3;
+}
+.ct-bars li > i {
+  display: block;
+  height: 14px;
+}
+.ct-bars li > i > i {
+  display: block;
+  height: 100%;
+  border-radius: 0 3px 3px 0;
+  background: #cdb5ab;
+}
+.ct-bars .hi > i > i {
+  background: var(--accent);
+}
+.ct-bars b {
+  font-weight: 500;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.ct-bars .hi span,
+.ct-bars .hi b {
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+.ct-charts {
+  margin-top: 48px;
+}
+
+.ct-daily,
+.ct-checks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px clamp(32px, 6vw, 80px);
+}
+.ct-daily ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ct-daily li {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+.ct-checks p {
+  margin: 0;
+}
+
+.ct-table {
+  overflow-x: auto;
+}
+.ct-table table {
+  width: 100%;
+  min-width: 660px;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.ct-table th,
+.ct-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+}
+.ct-table th:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+.ct-table thead th {
+  border-bottom: 2px solid var(--accent);
+  color: var(--muted);
+  font-weight: 500;
+}
+.ct-table tbody th {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.ct-projects {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ct-projects li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 8px 40px;
+  padding: 24px 0;
+  border-top: 1px solid var(--cream-dark);
+}
+.ct-projects h3 {
+  margin: 0;
+}
+.ct-projects p {
+  max-width: 68ch;
+  margin: 0;
+}
+
+.ct-sources {
+  padding: 32px 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+.ct-sources summary {
+  color: var(--accent-dark);
+  cursor: pointer;
+}
+.ct-sources a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 860px) {
+  .ct-intro {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    gap: 32px;
+  }
+  .ct-video {
+    grid-column: auto;
+    grid-row: auto;
+    width: 100%;
+    max-width: 360px;
+  }
+  .ct-two,
+  .ct-history {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ct-projects li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 620px) {
+  .ct-hero {
+    padding-top: calc(var(--header-h) + 70px);
+  }
+  .ct-daily,
+  .ct-checks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ct-timeline li {
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .ct-bars li {
+    grid-template-columns: 128px minmax(0, 1fr) 66px;
+    gap: 8px;
+  }
+  /* Pe telefon rămân tipul, prețul, prețul pe m² și numărul de oferte. */
+  .ct-table table {
+    min-width: 0;
+  }
+  .ct-table th,
+  .ct-table td {
+    padding: 12px 0 12px 10px;
+  }
+  .ct-table th {
+    white-space: normal;
+  }
+  .ct-table tr > :nth-child(4) {
+    display: none;
+  }
+}
