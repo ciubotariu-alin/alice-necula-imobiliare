@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { site } from "@/data/site";
-import { neighborhoods } from "@/data/neighborhoods";
+import { hoodHref, neighborhoods } from "@/data/neighborhoods";
 import { listedProperties, soldProperties } from "@/data/properties";
 import { socialIcons, IconHouse } from "@/components/icons";
 import Placeholder from "@/components/Placeholder";
@@ -179,7 +179,7 @@ export default function HomePage() {
           />
           <div className="grid grid-4">
             {neighborhoods.map((h) => (
-              <Link href={`/portofoliu#${h.slug}`} key={h.slug} className="hood-card">
+              <Link href={hoodHref(h.slug)} key={h.slug} className="hood-card">
                 {h.image ? (
                   <img src={h.image} alt="" className="hood-photo" loading="lazy" />
                 ) : (

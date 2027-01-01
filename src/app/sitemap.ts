@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...(storyIsDraft
       ? []
       : [{ path: "/povestile-clientilor/studiu-de-caz-primaverii", priority: 0.7, freq: "monthly" as const }]),
+    { path: "/cartiere/bucurestii-noi", priority: 0.8, freq: "monthly" },
     { path: "/recenzii", priority: 0.6, freq: "weekly" },
     { path: "/intrebari-frecvente", priority: 0.6, freq: "monthly" },
     { path: "/blog", priority: 0.7, freq: "weekly" },

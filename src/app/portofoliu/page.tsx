@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { listedProperties, soldProperties } from "@/data/properties";
-import { neighborhoods } from "@/data/neighborhoods";
+import { neighborhoods, photoCredit } from "@/data/neighborhoods";
 import PropertyCard from "@/components/PropertyCard";
 import SectionTitle from "@/components/SectionTitle";
 
@@ -44,6 +44,15 @@ export default function PortofoliuPage() {
             {neighborhoods.map((h) => (
               <div className="panel" id={h.slug} key={h.slug} style={{ scrollMarginTop: 120 }}>
                 {h.image && <img src={h.image} alt={h.name} className="hood-thumb" loading="lazy" />}
+                {h.image && photoCredit[h.image] && (
+                  <p style={{ color: "var(--muted)", fontSize: "0.85rem", margin: "-6px 0 10px" }}>
+                    Foto:{" "}
+                    <a href={photoCredit[h.image].href} target="_blank" rel="noreferrer">
+                      {photoCredit[h.image].by}, {photoCredit[h.image].license}
+                    </a>
+                    , decupată
+                  </p>
+                )}
                 <h3 style={{ fontSize: "1.15rem" }}>{h.name}</h3>
                 <p style={{ color: "var(--muted)", margin: 0 }}>{h.intro}</p>
               </div>
