@@ -19,7 +19,7 @@ export default function PropertyCard({ property }: { property: Property }) {
           {property.exclusive && <span className="badge accent">Reprezentare exclusivă</span>}
         </div>
         {property.image ? (
-          <img src={property.image} alt={property.title} className="property-photo" />
+          <img src={property.image} alt={property.title} className="property-photo" loading="lazy" />
         ) : (
           <Placeholder label={property.location} showIcon={false} />
         )}
