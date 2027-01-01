@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "title": "Aviației – apartament 4 camere, renovat integral",
+      "image": "/images/vandut-aviatiei-4-camere.jpg",
+      "price": "315.000 €",
+      "location": "București, Aviației",
+      "rooms": 4,
+      "baths": 2,
+      "surface": 80,
+      "exclusive": true
+    },
+    {
       "title": "Bucureștii Noi – apartament 3 camere",
       "image": "",
       "price": "132.000 €",
