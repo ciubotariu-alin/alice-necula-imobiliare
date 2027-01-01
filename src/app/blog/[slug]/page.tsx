@@ -80,7 +80,7 @@ export default async function ArticlePage({
           {post.image && <img src={post.image} alt={post.title} className="article-hero" />}
           <div className="article-body" dangerouslySetInnerHTML={{ __html: html }} />
           <div style={{ marginTop: 40 }}>
-            <Link href="/blog" className="btn btn-ghost">
+            <Link href="/blog" className="btn btn-primary">
               ← Toate articolele
             </Link>
           </div>

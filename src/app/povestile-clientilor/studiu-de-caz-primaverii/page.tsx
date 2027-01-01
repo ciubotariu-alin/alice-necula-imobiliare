@@ -60,7 +60,7 @@ export default function CaseStudyPage() {
           <h2 className="section-title plain">Ce poveste are casa ta?</h2>
           <p className="lead">Începe la fel: cu o conversație.</p>
           <div style={{ display: "flex", gap: 14, justifyContent: "center", flexWrap: "wrap", marginTop: 24 }}>
-            <Link href="/#evaluare" className="btn btn-navy">Evaluare gratuită</Link>
+            <Link href="/#evaluare" className="btn btn-primary">Evaluare gratuită</Link>
             <Link href="/experienta-de-vanzare" className="btn btn-ghost">Cum lucrăm</Link>
           </div>
         </div>

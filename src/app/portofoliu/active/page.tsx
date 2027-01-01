@@ -29,7 +29,7 @@ export default function Page() {
           </div>
           <div style={{ marginTop: 36, display: "flex", gap: 14, justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/portofoliu/vandute" className="btn btn-ghost">Vezi proprietățile vândute</Link>
-            <Link href="/#evaluare" className="btn btn-navy">Evaluare gratuită</Link>
+            <Link href="/#evaluare" className="btn btn-primary">Evaluare gratuită</Link>
           </div>
         </div>
       </section>

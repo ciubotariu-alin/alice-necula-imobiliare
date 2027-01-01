@@ -35,7 +35,7 @@ export default function FaqPage() {
           </div>
           <div style={{ marginTop: 40, textAlign: "center" }}>
             <p className="lead">Ai altă întrebare?</p>
-            <Link href="/contact" className="btn btn-navy">Scrie-mi</Link>
+            <Link href="/contact" className="btn btn-primary">Scrie-mi</Link>
           </div>
         </div>
       </section>

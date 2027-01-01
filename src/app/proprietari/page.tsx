@@ -65,7 +65,7 @@ export default function ProprietariPage() {
             ))}
           </div>
           <div style={{ marginTop: 28, textAlign: "center" }}>
-            <Link href="/experienta-de-vanzare" className="btn btn-ghost">
+            <Link href="/experienta-de-vanzare" className="btn btn-primary">
               Vezi experiența clientului
             </Link>
           </div>

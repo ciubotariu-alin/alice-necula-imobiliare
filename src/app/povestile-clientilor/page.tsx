@@ -27,7 +27,7 @@ export default function PovestiPage() {
             <span className="story-card-more">Citește povestea →</span>
           </Link>
           <div style={{ marginTop: 40, textAlign: "center" }}>
-            <Link href="/recenzii" className="btn btn-ghost">Citește recenziile</Link>
+            <Link href="/recenzii" className="btn btn-primary">Citește recenziile</Link>
           </div>
         </div>
       </section>

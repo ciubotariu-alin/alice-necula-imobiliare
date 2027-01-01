@@ -23,7 +23,7 @@ export default function RecenziiPage() {
         <div className="container reviews-page">
           <Reviews limit={12} />
           <div style={{ marginTop: 40, textAlign: "center" }}>
-            <Link href="/povestile-clientilor" className="btn btn-ghost">Poveștile clienților</Link>
+            <Link href="/povestile-clientilor" className="btn btn-primary">Poveștile clienților</Link>
           </div>
         </div>
       </section>
