@@ -36,7 +36,11 @@ export const slugify = (text: string) =>
 const properNames = new Map(
   [
     ...neighborhoods.items.map((n) => n.name),
-    "București", "Aviației", "Herăstrău", "Primăverii", "Ștefan cel Mare", "Piața Victoriei", "Piața Romană",
+    "București", "Aviației", "Herăstrău", "Primăverii", "Ștefan cel Mare", "Romană", "Universității",
+    "Piața Victoriei", "Piața Romană", "Piața Unirii", "Piața Universității", "Piața Muncii", "Piața Sudului",
+    "Văcărești", "Dorobanți", "Crângași", "Cișmigiu", "Grădina Icoanei", "Armenească", "Moșilor", "Drumul Sării",
+    "Sălaj", "Grozăvești", "Giulești", "Grivița", "Apărătorii Patriei", "Brâncoveanu", "Brâncuși",
+    "Henri Coandă", "Mogoșoaia", "Ștefăneștii de Jos", "Afumați", "Dobroești", "Măgurele", "Popești-Leordeni", "Balotești",
   ].map((name) => [slugify(name), name]),
 );
 const properName = (text: string) => properNames.get(slugify(text).replace(/^p-ta-/, "piata-")) ?? text;
