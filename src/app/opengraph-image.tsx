@@ -18,7 +18,7 @@ export default function OpengraphImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px 96px",
-          background: "linear-gradient(135deg, #17324b 0%, #1f4262 100%)",
+          background: "linear-gradient(135deg, #141414 0%, #2b2b2b 100%)",
           color: "#ffffff",
           fontFamily: "Georgia, serif",
         }}
@@ -40,7 +40,7 @@ export default function OpengraphImage() {
         <div
           style={{
             fontSize: 40,
-            color: "#dfe7ee",
+            color: "#e6e6e6",
             marginTop: 28,
             maxWidth: 820,
           }}

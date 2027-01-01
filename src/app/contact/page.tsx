@@ -26,7 +26,7 @@ export default function ContactPage() {
         <div className="container">
           <div className="split split-contact">
             <div>
-              <SectionTitle eyebrow="Date de contact" title="Hai să vorbim" plain />
+              <SectionTitle eyebrow="Date de contact" title="Vorbește cu Alice" plain />
               <div style={{ display: "grid", gap: 18, marginTop: 8 }}>
                 <a href={`mailto:${site.email}`} className="panel" style={{ display: "flex", gap: 14, alignItems: "center" }}>
                   <span className="num-badge" style={{ width: 44, height: 44 }}>

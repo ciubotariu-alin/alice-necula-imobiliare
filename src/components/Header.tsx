@@ -18,14 +18,15 @@ export default function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Pe prima pagină, meniul stă transparent peste poză până la derulare sau deschiderea meniului ☰.
-  const overPhoto = pathname === "/" && !scrolled && !open;
+  // Toate paginile încep cu o zonă închisă la culoare (sau cu poza, pe prima pagină): meniul stă
+  // transparent peste ea până la derulare sau deschiderea meniului ☰.
+  const overPhoto = !scrolled && !open;
 
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
   return (
-    <header className={`site-header ${overPhoto ? "over-photo" : ""}`} data-tone={process.env.HERO_TONE_TOP}>
+    <header className={`site-header ${overPhoto ? "over-photo" : ""}`} data-tone={pathname === "/" ? process.env.HERO_TONE_TOP : "dark"}>
       <div className="container topbar">
         <Link href="/" className="brand" aria-label="Alice Necula - acasă">
           <span className="brand-mark">N</span>
