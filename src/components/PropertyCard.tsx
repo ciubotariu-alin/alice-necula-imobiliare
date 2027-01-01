@@ -40,7 +40,7 @@ export default function PropertyCard({ property }: { property: Property }) {
               )}
               {property.baths > 0 && (
                 <span>
-                  <IconBath style={{ width: 16, height: 16 }} /> {property.baths} băi
+                  <IconBath style={{ width: 16, height: 16 }} /> {property.baths} {property.baths === 1 ? "baie" : "băi"}
                 </span>
               )}
               {property.surface > 0 && (
