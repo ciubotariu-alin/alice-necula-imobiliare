@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Aviației – apartament 4 camere, renovat integral",
+      "image": "/images/vandut-aviatiei-4-camere.jpg",
+      "location": "București, Aviației",
+      "price": "315.000 €",
+      "rooms": 4,
+      "baths": 2,
+      "surface": 80,
+      "exclusive": true
+    },
+    {
+      "title": "Victoriei – apartament 2 camere",
+      "image": "/images/oferta-320-6aac05496e143e.jpg",
+      "location": "București, Victoriei",
+      "price": "117.000 €",
+      "rooms": 2,
+      "baths": 1,
+      "surface": 38,
+      "exclusive": true
+    },
+    {
       "title": "Domenii – apartament 3 camere, 160 mp.",
       "image": "/images/oferta-181-63287d2a75ac61.jpg",
       "location": "București, Domenii",
@@ -18,26 +38,6 @@
       "rooms": 3,
       "baths": 2,
       "surface": 84,
-      "exclusive": true
-    },
-    {
-      "title": "Victoriei – apartament 2 camere",
-      "image": "/images/oferta-320-6aac05496e143e.jpg",
-      "location": "București, Victoriei",
-      "price": "117.000 €",
-      "rooms": 2,
-      "baths": 1,
-      "surface": 38,
-      "exclusive": true
-    },
-    {
-      "title": "Aviației – apartament 4 camere, renovat integral",
-      "image": "/images/vandut-aviatiei-4-camere.jpg",
-      "location": "București, Aviației",
-      "price": "315.000 €",
-      "rooms": 4,
-      "baths": 2,
-      "surface": 80,
       "exclusive": true
     }
   ]
