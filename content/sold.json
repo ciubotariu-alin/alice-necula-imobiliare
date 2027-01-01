@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "title": "Domenii – apartament 3 camere",
+      "location": "București, Domenii",
+      "price": "460.000 €",
+      "rooms": 3,
+      "baths": 2,
+      "surface": 143,
+      "exclusive": true,
+      "image": "/images/oferta-181-63287d2a75ac61.jpg"
+    },
+    {
       "title": "Vacaresti – apartament 3 camere",
       "location": "București, Vacaresti",
       "price": "250.000 €",
