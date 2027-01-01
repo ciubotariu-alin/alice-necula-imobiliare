@@ -66,7 +66,7 @@ export default function HomePage() {
           <div className="intro">
             <h2 className="intro-title">
               <span>Cu mine vorbește piața. </span>
-              <span>Cu tine vorbesc eu</span>
+              <span>Cu tine vorbesc eu.</span>
             </h2>
             <div className="intro-text">
               <p className="intro-lead">
