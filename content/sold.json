@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "title": "Bucureștii Noi – apartament 3 camere",
+      "image": "",
+      "price": "132.000 €",
+      "location": "București, Bucureștii Noi",
+      "rooms": 3,
+      "baths": 1,
+      "surface": 66,
+      "exclusive": true
+    },
+    {
+      "title": "1 Mai – apartament 2 camere",
+      "image": "",
+      "price": "104.000 €",
+      "location": "București, 1 Mai",
+      "rooms": 2,
+      "baths": 1,
+      "surface": 52,
+      "exclusive": true
+    },
+    {
+      "title": "Domenii – vilă cu grădină",
+      "image": "/images/63a19bce-b6a2-4f94-b758-54572869d21a.jpeg",
+      "price": "410.000 €",
+      "location": "București, Domenii",
+      "rooms": 5,
+      "baths": 3,
+      "surface": 210,
+      "exclusive": true
+    }
+  ]
+}

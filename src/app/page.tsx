@@ -240,10 +240,17 @@ export default function HomePage() {
             lead="Tranzacții finalizate cu succes, în interesul vânzătorilor pe care i-am reprezentat."
           />
           <div className="grid grid-3">
-            {soldProperties.map((p) => (
+            {soldProperties.slice(0, 3).map((p) => (
               <PropertyCard key={p.id} property={p} />
             ))}
           </div>
+          {soldProperties.length > 3 && (
+            <div style={{ marginTop: 28 }}>
+              <Link href="/portofoliu/vandute" className="btn btn-primary">
+                Vezi toate vânzările
+              </Link>
+            </div>
+          )}
         </div>
       </section>
 

@@ -40,7 +40,7 @@
               files: [
                 {
                   name: "lista",
-                  label: "Listă proprietăți",
+                  label: "Proprietăți active",
                   file: "content/properties.json",
                   fields: [
                     {
@@ -62,6 +62,7 @@
                           name: "status",
                           label: "Status",
                           widget: "select",
+                          hint: "Dacă alegi „Vândut”, proprietatea trece singură la vândute.",
                           default: "de-vanzare",
                           options: [
                             { label: "De vânzare", value: "de-vanzare" },
@@ -72,6 +73,33 @@
                         { name: "exclusive", label: "Reprezentare exclusivă", widget: "boolean", default: true },
                         { name: "zeroCommission", label: "0% comision", widget: "boolean", default: false },
                         { name: "id", label: "Identificator unic", widget: "string", hint: "litere mici fără spații — ex: pipera-3-camere" },
+                      ],
+                    },
+                  ],
+                },
+                {
+                  name: "vandute",
+                  label: "Proprietăți vândute",
+                  file: "content/sold.json",
+                  fields: [
+                    {
+                      name: "items",
+                      label: "Proprietăți vândute",
+                      label_singular: "Proprietate vândută",
+                      widget: "list",
+                      add_to_top: true,
+                      required: false,
+                      summary: "{{fields.title}}",
+                      hint: "Primele 3 apar și pe prima pagină. Trage de ele ca să schimbi ordinea.",
+                      fields: [
+                        { name: "title", label: "Titlu", widget: "string", hint: "ex: Domenii – apartament 3 camere" },
+                        { name: "image", label: "Fotografie", widget: "image", required: false },
+                        { name: "location", label: "Locație", widget: "string", hint: "ex: București, Domenii" },
+                        { name: "price", label: "Preț", widget: "string", required: false, hint: "ex: 120.000 €. Lasă gol dacă nu vrei să apară." },
+                        { name: "rooms", label: "Camere", widget: "number", default: 0, value_type: "int", min: 0, required: false, hint: "0 = nu apare" },
+                        { name: "baths", label: "Băi", widget: "number", default: 0, value_type: "int", min: 0, required: false, hint: "0 = nu apare" },
+                        { name: "surface", label: "Suprafață (mp)", widget: "number", default: 0, value_type: "int", min: 0, required: false, hint: "0 = nu apare" },
+                        { name: "exclusive", label: "Reprezentare exclusivă", widget: "boolean", default: true },
                       ],
                     },
                   ],
