@@ -5,7 +5,7 @@ import ContactForm from "@/components/ContactForm";
 import { exclusiveReasons } from "@/data/services";
 
 export const metadata: Metadata = {
-  title: "Proprietari",
+  title: "Vinde casa",
   alternates: { canonical: "/proprietari" },
   description:
     "Pentru proprietarii care vor să vândă: reprezentare exclusivă, evaluare corectă și un proces predictibil, condus în interesul tău.",
@@ -23,9 +23,10 @@ export default function ProprietariPage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Proprietari</div>
-          <h1>Vinzi cu un specialist doar de partea ta</h1>
+          <div className="pill" style={{ marginBottom: 16 }}>Vinzi</div>
+          <h1>Vinde casa</h1>
           <p>
+            Vinzi cu un specialist doar de partea ta.{" "}
             Vânzarea locuinței este una dintre cele mai mari decizii din viața ta. Merită
             reprezentare exclusivă, fără conflict de interese.
           </p>
@@ -65,7 +66,7 @@ export default function ProprietariPage() {
           </div>
           <div style={{ marginTop: 28, textAlign: "center" }}>
             <Link href="/experienta-de-vanzare" className="btn btn-ghost">
-              Vezi experiența completă de vânzare
+              Vezi experiența clientului
             </Link>
           </div>
         </div>

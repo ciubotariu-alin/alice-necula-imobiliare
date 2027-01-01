@@ -5,7 +5,7 @@ import SectionTitle from "@/components/SectionTitle";
 import media from "../../../content/media.json";
 
 export const metadata: Metadata = {
-  title: "Despre",
+  title: "Despre Alice",
   alternates: { canonical: "/despre" },
   description:
     "Alice Necula — agent imobiliar cu peste 12 ani de experiență în vânzarea locuințelor din zona de nord a Bucureștiului.",
@@ -39,9 +39,10 @@ export default function DesprePage() {
       <section className="page-hero">
         <div className="container">
           <div className="pill" style={{ marginBottom: 16 }}>Despre</div>
-          <h1>Construiesc relații, nu doar tranzacții</h1>
+          <h1>Despre Alice</h1>
           <p>
-            Un agent imobiliar dedicat, care abordează strategic un mod de lucru exclusiv,
+            Construiesc relații, nu doar tranzacții.{" "}
+            Sunt un agent imobiliar dedicat, care abordează strategic un mod de lucru exclusiv,
             bazat pe seriozitate, încredere și o bună cunoaștere a pieței.
           </p>
         </div>

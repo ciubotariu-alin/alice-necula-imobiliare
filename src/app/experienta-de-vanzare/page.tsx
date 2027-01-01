@@ -6,7 +6,7 @@ import { whyHireMe, financialOffer } from "@/data/services";
 import SectionTitle from "@/components/SectionTitle";
 
 export const metadata: Metadata = {
-  title: "Experiența de vânzare",
+  title: "Experiența clientului",
   alternates: { canonical: "/experienta-de-vanzare" },
   description:
     "Parcursul complet al unei vânzări de succes: consultanță, strategie de preț, pregătirea casei, marketing, negociere și asistență post-tranzacție.",
@@ -17,8 +17,8 @@ export default function ExperiencePage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Experiența de vânzare</div>
-          <h1>Experiența ta de vânzare</h1>
+          <div className="pill" style={{ marginBottom: 16 }}>Vinzi</div>
+          <h1>Experiența clientului</h1>
           <p style={{ letterSpacing: "0.06em", textTransform: "uppercase", fontSize: "0.82rem" }}>
             Consultanță · Strategie · Planificare · Implementare · Promovare · Coordonare ·
             Negociere · Vânzare

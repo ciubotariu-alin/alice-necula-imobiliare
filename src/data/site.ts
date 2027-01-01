@@ -42,24 +42,60 @@ export const site = {
   ],
 } as const;
 
-export type NavItem = {
-  label: string;
-  href: string;
-  children?: { label: string; href: string }[];
+export type NavLink = { label: string; href: string };
+export type NavItem = NavLink & {
+  children?: (NavLink & { children?: NavLink[] })[];
 };
 
 export const nav: NavItem[] = [
   { label: "Acasă", href: "/" },
-  { label: "Despre", href: "/despre" },
-  { label: "Portofoliu", href: "/portofoliu" },
-  { label: "Proprietari", href: "/proprietari" },
   {
-    label: "Servicii",
-    href: "/servicii",
+    label: "Vinzi",
+    href: "/proprietari",
     children: [
-      { label: "Servicii proprietari", href: "/servicii" },
-      { label: "Experiența de vânzare", href: "/experienta-de-vanzare" },
+      { label: "Vinde casa", href: "/proprietari" },
+      { label: "Evaluare gratuită", href: "/#evaluare" },
+      { label: "Experiența clientului", href: "/experienta-de-vanzare" },
     ],
   },
+  {
+    label: "Proprietăți",
+    href: "/portofoliu",
+    children: [
+      { label: "Vândute", href: "/portofoliu/vandute" },
+      { label: "Active", href: "/portofoliu/active" },
+    ],
+  },
+  {
+    label: "Despre",
+    href: "/despre",
+    children: [
+      { label: "Despre Alice", href: "/despre" },
+      {
+        label: "Poveștile clienților",
+        href: "/povestile-clientilor",
+        children: [
+          { label: "Toate poveștile", href: "/povestile-clientilor" },
+          { label: "Studiu de caz: o casă din Primăverii", href: "/povestile-clientilor/studiu-de-caz-primaverii" },
+        ],
+      },
+      { label: "Recenzii", href: "/recenzii" },
+      { label: "FAQ", href: "/intrebari-frecvente" },
+      { label: "Blog", href: "/blog" },
+    ],
+  },
+];
+
+// Lista din footer: paginile principale, plus cele care nu apar în meniul de sus.
+export const footerNav: NavLink[] = [
+  { label: "Acasă", href: "/" },
+  { label: "Vinde casa", href: "/proprietari" },
+  { label: "Evaluare gratuită", href: "/#evaluare" },
+  { label: "Experiența clientului", href: "/experienta-de-vanzare" },
+  { label: "Servicii proprietari", href: "/servicii" },
+  { label: "Proprietăți", href: "/portofoliu" },
+  { label: "Despre Alice", href: "/despre" },
+  { label: "Poveștile clienților", href: "/povestile-clientilor" },
   { label: "Blog", href: "/blog" },
+  { label: "Contact", href: "/contact" },
 ];

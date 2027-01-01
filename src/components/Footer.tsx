@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { nav, site } from "@/data/site";
+import { footerNav, site } from "@/data/site";
 import { neighborhoods } from "@/data/neighborhoods";
 import { socialIcons } from "./icons";
 
@@ -48,14 +48,11 @@ export default function Footer() {
           <div>
             <h4>Navigare</h4>
             <ul className="footer-links">
-              {nav.map((n) => (
+              {footerNav.map((n) => (
                 <li key={n.href}>
                   <Link href={n.href}>{n.label}</Link>
                 </li>
               ))}
-              <li>
-                <Link href="/contact">Contact</Link>
-              </li>
             </ul>
           </div>
 

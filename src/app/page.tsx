@@ -16,7 +16,7 @@ import { faqs } from "@/data/faq";
 import { faqSchema } from "@/lib/seo";
 
 const features = [
-  { title: "Experiența de vânzare", sub: "Cum lucrăm împreună", href: "/experienta-de-vanzare", variant: "navy" as const, img: media.featureExperienta },
+  { title: "Experiența clientului", sub: "Cum lucrăm împreună", href: "/experienta-de-vanzare", variant: "navy" as const, img: media.featureExperienta },
   { title: "Proprietăți", sub: "Listate exclusiv", href: "/portofoliu", variant: "default" as const, img: media.featureProprietati },
   { title: "Amarant & cuișoare", sub: "Blog · chestii imobiliare", href: "/blog", variant: "accent" as const, img: media.featureBlog },
 ];
@@ -43,8 +43,8 @@ export default function HomePage() {
               <span>din toată agitația.</span>
             </h1>
             <p className="hero-lead">
-              Ai decis să vinzi. Cât din ziua ta vrei să dedici telefoanelor, vizionărilor și
-              discuțiilor despre preț?
+              Ai decis să vinzi. Câți oameni ai vrea să afle că îți vinzi casa? Și câți dintre ei ai
+              vrea să aibă numărul tău de telefon?
             </p>
             <div className="hero-socials">
               {site.socials.map((s) => {
@@ -63,14 +63,31 @@ export default function HomePage() {
       {/* INTRO + FEATURES */}
       <section className="section">
         <div className="container">
-          <div className="center head-block">
-            <span className="divider-mark">— — —</span>
-            <h2 className="section-title">Cea mai importantă mutare a ta</h2>
-            <p className="lead">
-              Te ajut să îți vinzi locuința din zona de nord cu o evaluare corectă, în
-              condițiile tale, servind un singur interes — al tău — și cu atenție la fiecare
-              detaliu al tranzacției.
-            </p>
+          <div className="intro">
+            <h2 className="intro-title">
+              <span>Cu mine vorbește piața. </span>
+              <span>Cu tine vorbesc eu</span>
+            </h2>
+            <div className="intro-text">
+              <p className="intro-lead">
+                Cred că, atunci când îți scoți casa la vânzare, <span className="nowrap">n-ar</span>{" "}
+                trebui să-ți dai și viața peste cap.
+              </p>
+              <p>
+                De aceea am creat serviciul de vânzare prin reprezentant personal. Preiau relația ta cu
+                întreaga piață imobiliară, astfel încât să poți beneficia de oportunitățile acesteia
+                fără să fii obligat să gestionezi personal complexitatea ei.
+              </p>
+              <p>
+                Nu trebuie să administrezi activitatea zilnică a vânzării. Accesul la tine, la
+                locuință și la informațiile sale este gestionat profesional, în timp ce păstrezi
+                autoritatea asupra condițiilor comerciale și primești recomandări argumentate pentru
+                decizii informate.
+              </p>
+              <Link href="/despre" className="btn btn-navy">
+                Despre Alice
+              </Link>
+            </div>
           </div>
           <div className="grid grid-3">
             {features.map((f) => (
@@ -209,7 +226,7 @@ export default function HomePage() {
       <section className="section alt">
         <div className="container">
           <SectionTitle
-            eyebrow="Portofoliu"
+            eyebrow="Proprietăți"
             title="Proprietăți listate exclusiv"
             lead="O selecție din proprietățile rezidențiale pe care le reprezint în acest moment."
           />
@@ -296,7 +313,7 @@ export default function HomePage() {
           <div className="split split-wide">
             <div>
               <SectionTitle
-                eyebrow="Află de la expert"
+                eyebrow="Evaluare gratuită"
                 title={<>Cât valorează casa ta în 2026?</>}
                 plain
               />

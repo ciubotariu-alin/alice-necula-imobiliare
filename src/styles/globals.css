@@ -39,6 +39,10 @@
 html {
   scroll-behavior: smooth;
 }
+/* Ținta linkului „Evaluare gratuită”: rămâne loc sub bara de sus, care e fixă. */
+#evaluare {
+  scroll-margin-top: 28px;
+}
 
 body {
   margin: 0;
@@ -390,6 +394,7 @@ p {
   min-width: 240px;
   background: #fff;
   border: 1px solid var(--line);
+  border-top: 2px solid var(--accent);
   border-radius: var(--radius-sm);
   box-shadow: var(--shadow);
   padding: 8px;
@@ -397,7 +402,8 @@ p {
   visibility: hidden;
   transition: all 0.18s ease;
 }
-.has-dropdown:hover .dropdown {
+.has-dropdown:hover .dropdown,
+.has-dropdown:has(:focus-visible) .dropdown {
   opacity: 1;
   visibility: visible;
   transform: translateX(-50%) translateY(2px);
@@ -411,9 +417,50 @@ p {
   border-radius: var(--radius-sm);
   color: var(--ink);
 }
-.dropdown a:hover {
+.dropdown a:hover,
+.has-flyout:hover > a {
   background: var(--cream);
   color: var(--navy);
+}
+/* Al treilea nivel: panou lateral, deschis spre stânga. */
+.has-flyout {
+  position: relative;
+}
+.has-flyout > a {
+  display: flex;
+  justify-content: space-between;
+}
+.has-flyout > a::after {
+  content: "‹";
+}
+.flyout {
+  position: absolute;
+  top: -10px;
+  right: calc(100% + 8px);
+  width: max-content;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--accent);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.18s ease, visibility 0.18s ease;
+}
+/* Acoperă spațiul dintre panouri, ca să nu se închidă când muți mouse-ul. */
+.flyout::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 100%;
+  width: 10px;
+}
+.has-flyout:hover .flyout,
+.has-flyout:has(:focus-visible) .flyout {
+  opacity: 1;
+  visibility: visible;
 }
 
 .nav-toggle {
@@ -1297,7 +1344,8 @@ p {
     width: 32px;
   }
   .dropdown,
-  .has-dropdown:hover .dropdown {
+  .has-dropdown:hover .dropdown,
+  .has-dropdown:has(:focus-visible) .dropdown {
     position: static;
     transform: none;
     opacity: 1;
@@ -1306,6 +1354,28 @@ p {
     border: none;
     padding: 0;
     text-align: center;
+  }
+  /* Pe telefon nu e loc în lateral: povestea stă sub titlul ei. */
+  .has-flyout > a {
+    justify-content: center;
+  }
+  .has-flyout > a::after,
+  .flyout::after,
+  .flyout a.all {
+    display: none;
+  }
+  .flyout {
+    position: static;
+    width: auto;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+  }
+  .flyout a {
+    padding: 4px 14px 10px;
+    color: var(--muted);
   }
 }
 
@@ -1454,4 +1524,244 @@ p {
   border-left: 3px solid var(--accent);
   color: var(--muted);
   font-style: italic;
+}
+
+/* ---------- Textul de sub poza principală ---------- */
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(28px, 7vw, 96px);
+  align-items: start;
+  margin-bottom: 72px;
+}
+.intro-title {
+  align-self: center;
+  margin: 0;
+  color: #111;
+  text-align: center;
+  font-size: clamp(2.2rem, 4.6vw, 3.9rem);
+  font-weight: 400;
+  line-height: 1.12;
+}
+.intro-title span {
+  display: block;
+  text-wrap: balance;
+}
+.intro-text p {
+  margin: 0 0 1em;
+  font-size: 1.15rem;
+}
+.intro-text .intro-lead {
+  color: var(--accent);
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  line-height: 1.3;
+  text-wrap: pretty;
+}
+.intro-text .btn {
+  margin-top: 12px;
+}
+.nowrap {
+  white-space: nowrap;
+}
+@media (max-width: 800px) {
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+    margin-bottom: 48px;
+  }
+}
+
+/* ---------- Recenzii (pagina) ---------- */
+.reviews-page .reviews-row {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+
+/* ---------- Povești / studiu de caz ---------- */
+.story-card {
+  display: block;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: clamp(32px, 6vw, 64px);
+  border-radius: var(--radius);
+  background: var(--navy);
+  color: #d5dfe8;
+  transition: background-color 0.2s ease;
+}
+.story-card:hover {
+  background: var(--navy-700);
+}
+.story-card small,
+.story-card-more {
+  color: var(--accent-light);
+}
+.story-card h2 {
+  margin: 8px 0 12px;
+  color: #fff;
+  font-size: clamp(1.7rem, 4vw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+.case-study {
+  --night: #10283c;
+}
+.story-draft {
+  margin: 0;
+  padding: 10px 24px;
+  background: var(--cream-dark);
+  color: var(--navy);
+  text-align: center;
+  font-size: 0.95rem;
+}
+.story-hero {
+  background: var(--night);
+  color: #d5dfe8;
+  padding: clamp(56px, 9vw, 110px) 0 clamp(32px, 5vw, 64px);
+}
+.story-hero h1 {
+  max-width: 15ch;
+  margin: 20px 0;
+  color: #fff;
+  font-size: clamp(2.4rem, 6.4vw, 5rem);
+  font-weight: 400;
+  line-height: 1.06;
+}
+.story-hero p {
+  max-width: 56ch;
+  margin: 0;
+  font-size: 1.2rem;
+}
+/* Fără overflow: hidden aici, altfel desenul nu mai rămâne fix la derulare. */
+.story-night {
+  background: var(--night);
+  color: #d5dfe8;
+  padding-bottom: 96px;
+}
+.story {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(32px, 6vw, 88px);
+  align-items: start;
+}
+.story-stage {
+  position: sticky;
+  top: calc(var(--header-h) + 8vh);
+}
+.house {
+  display: block;
+  width: 100%;
+  max-height: 72vh;
+}
+.house * {
+  transition: fill 0.9s ease, opacity 0.9s ease, transform 1.1s ease;
+}
+.house .moon { fill: #f3e6d8; }
+.house .stars-dots { fill: #fff; opacity: 0.6; }
+.house .roof,
+.house .chimney { fill: #8f4c39; }
+.house .wall { fill: #e9dcd3; }
+.house .trim { fill: #cbb5a9; }
+.house .pane { fill: #2a4359; }
+.house .glow { fill: #ffd58f; opacity: 0; }
+.house .lit .pane { fill: #ffd58f; }
+.house .lit .glow { opacity: 0.35; }
+.house .bars { stroke: #f8efeb; stroke-width: 2.5; }
+.house .doorway { fill: #ffe2ad; }
+.house .door { fill: #17324b; transform-origin: 178px 260px; }
+.house .door circle { fill: #dc9c86; }
+.house.open .door { transform: scaleX(0.22); }
+.house .light { fill: #ffd58f; opacity: 0; }
+.house.open .light { opacity: 0.4; }
+.house .tree { stroke: #6d5347; stroke-width: 4; fill: none; stroke-linecap: round; }
+.house .leaf { fill: #3f6659; }
+.house .ground { stroke: #44607a; stroke-width: 2; }
+.chapter {
+  min-height: 72vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.chapter-num {
+  color: var(--accent-light);
+  font-size: 1.5rem;
+}
+.chapter h2 {
+  margin: 4px 0 16px;
+  color: #fff;
+  font-size: clamp(1.7rem, 3.2vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+.chapter p {
+  margin: 0 0 1em;
+  font-size: 1.15rem;
+}
+.chapter .chapter-alice {
+  margin: 8px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 1rem;
+}
+.chapter-alice strong {
+  display: block;
+  color: var(--accent-light);
+}
+.story-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 28px;
+  margin: 36px 0 0;
+}
+.story-facts div {
+  border-top: 1px solid var(--accent);
+  padding-top: 14px;
+}
+.story-facts dt {
+  color: var(--muted);
+}
+.story-facts dd {
+  margin: 4px 0 0;
+  color: var(--navy);
+  font-size: 1.7rem;
+  line-height: 1.2;
+}
+.story-facts dd.todo {
+  color: var(--accent-dark);
+  font-size: 1.2rem;
+  font-style: italic;
+}
+.story-quote {
+  max-width: 720px;
+  margin: 56px auto 0;
+  text-align: center;
+  color: var(--navy);
+  font-size: 1.5rem;
+}
+.story-quote cite {
+  color: var(--muted);
+  font-size: 1rem;
+}
+@media (max-width: 800px) {
+  .story {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .story-stage {
+    top: var(--header-h);
+    z-index: 1;
+    margin: 0 -24px;
+    padding: 10px 24px;
+    background: var(--night);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .house {
+    height: min(26vh, 220px);
+  }
+  .chapter {
+    min-height: 0;
+    padding: 48px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .house * {
+    transition: none;
+  }
 }

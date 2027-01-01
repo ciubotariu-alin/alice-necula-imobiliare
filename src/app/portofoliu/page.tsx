@@ -6,7 +6,7 @@ import PropertyCard from "@/components/PropertyCard";
 import SectionTitle from "@/components/SectionTitle";
 
 export const metadata: Metadata = {
-  title: "Portofoliu",
+  title: "Proprietăți",
   alternates: { canonical: "/portofoliu" },
   description:
     "Proprietăți rezidențiale listate exclusiv și tranzacții finalizate în zona de nord a Bucureștiului.",
@@ -17,8 +17,8 @@ export default function PortofoliuPage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>Portofoliu</div>
-          <h1>Proprietăți & cartiere</h1>
+          <div className="pill" style={{ marginBottom: 16 }}>Zona de nord</div>
+          <h1>Proprietăți</h1>
           <p>Proprietăți listate exclusiv, tranzacții finalizate și zonele pe care le cunosc în detaliu.</p>
         </div>
       </section>
