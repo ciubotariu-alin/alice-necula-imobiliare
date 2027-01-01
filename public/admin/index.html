@@ -33,6 +33,16 @@
           },
           media_folder: "public/images",
           public_folder: "/images",
+          // Pozele urcate din panou sunt micșorate înainte de salvare: cele din telefon au 3-4 MB fiecare.
+          media_libraries: {
+            default: {
+              config: {
+                transformations: {
+                  raster_image: { format: "webp", quality: 82, width: 2000, height: 2000 },
+                },
+              },
+            },
+          },
           site_url: window.location.origin,
           collections: [
             {

@@ -91,7 +91,7 @@ export default function HomePage() {
               <Link href={f.href} key={f.title} className="feature-card">
                 {f.img ? (
                   <>
-                    <img src={f.img} alt="" className="feature-photo" />
+                    <img src={f.img} alt="" className="feature-photo" loading="lazy" />
                     <span className="feature-shade" />
                   </>
                 ) : (
@@ -181,7 +181,7 @@ export default function HomePage() {
             {neighborhoods.map((h) => (
               <Link href={`/portofoliu#${h.slug}`} key={h.slug} className="hood-card">
                 {h.image ? (
-                  <img src={h.image} alt="" className="hood-photo" />
+                  <img src={h.image} alt="" className="hood-photo" loading="lazy" />
                 ) : (
                   <div className="ph">
                     <IconHouse style={{ width: 30, height: 30, opacity: 0.5 }} />

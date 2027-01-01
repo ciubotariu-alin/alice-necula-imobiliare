@@ -32,7 +32,7 @@ export default function BlogPage() {
                     {post.category}
                   </span>
                   {post.image ? (
-                    <img src={post.image} alt={post.title} className="property-photo" />
+                    <img src={post.image} alt={post.title} className="property-photo" loading="lazy" />
                   ) : (
                     <Placeholder showIcon />
                   )}
