@@ -1481,6 +1481,81 @@ p {
   margin: 0;
 }
 
+/* Pagina FAQ: titlu la stânga, întrebări despărțite de linii, săgeată la dreapta */
+.page-bar {
+  height: var(--header-h);
+  margin-top: calc(-1 * var(--header-h));
+  background: var(--navy);
+}
+.faq-page h1 {
+  margin: 0 0 40px;
+  font-size: clamp(2rem, 4.4vw, 3.2rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.faq-lines details {
+  border-top: 1px solid #dadada;
+}
+.faq-lines details:last-child {
+  border-bottom: 1px solid #dadada;
+}
+.faq-lines summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 56px;
+  padding: 24px 0;
+  color: var(--navy);
+  font-size: 1.5rem;
+  line-height: 1.25;
+  cursor: pointer;
+  list-style: none;
+}
+.faq-lines summary::-webkit-details-marker {
+  display: none;
+}
+.faq-lines summary::after {
+  content: "";
+  flex: none;
+  width: 11px;
+  height: 11px;
+  margin: 6px 6px 0 0;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.faq-lines details[open] summary::after {
+  margin-top: 12px;
+  transform: rotate(225deg);
+}
+.faq-lines summary:hover::after {
+  border-color: var(--accent);
+}
+.faq-lines p {
+  margin: 0;
+  padding: 0 80px 24px 0;
+  color: var(--ink);
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+.faq-more {
+  margin-top: 40px;
+}
+@media (max-width: 800px) {
+  .faq-page h1 {
+    margin-bottom: 20px;
+  }
+  .faq-lines summary {
+    gap: 24px;
+    padding: 16px 0;
+    font-size: 1.25rem;
+  }
+  .faq-lines p {
+    padding: 0 32px 16px 0;
+    font-size: 1.1rem;
+  }
+}
+
 /* ---------- Article (blog post) ---------- */
 .article {
   max-width: 760px;

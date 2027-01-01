@@ -15,25 +15,19 @@ export default function FaqPage() {
   return (
     <>
       <JsonLd data={faqSchema(faqs)} />
-      <section className="page-hero">
+      <div className="page-bar" />
+      <section className="section faq-page">
         <div className="container">
-          <div className="pill" style={{ marginBottom: 16 }}>FAQ</div>
-          <h1>Întrebări frecvente</h1>
-          <p>Ce vor să știe vânzătorii înainte de primul pas.</p>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="container">
-          <div className="faq">
-            {faqs.map((f) => (
-              <details key={f.q}>
+          <h1>București, Sector 1: Întrebări frecvente</h1>
+          <div className="faq-lines">
+            {faqs.map((f, i) => (
+              <details key={f.q} open={i === 0}>
                 <summary>{f.q}</summary>
-                <p className="faq-a">{f.a}</p>
+                <p>{f.a}</p>
               </details>
             ))}
           </div>
-          <div style={{ marginTop: 40, textAlign: "center" }}>
+          <div className="faq-more">
             <p className="lead">Ai altă întrebare?</p>
             <Link href="/contact" className="btn btn-primary">Scrie-mi</Link>
           </div>
