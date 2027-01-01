@@ -38,16 +38,32 @@ export default function Header() {
                 <div className="has-dropdown" key={item.href}>
                   <Link
                     href={item.href}
-                    className={`navlink ${item.children.some((c) => isActive(c.href)) ? "active" : ""}`}
+                    className={`navlink ${[item, ...item.children].some((c) => isActive(c.href)) ? "active" : ""}`}
                     onClick={() => setOpen(false)}
                   >
                     {item.label} ▾
                   </Link>
                   <div className="dropdown">
                     {item.children.map((c) => (
-                      <Link href={c.href} key={c.href} onClick={() => setOpen(false)}>
-                        {c.label}
-                      </Link>
+                      <div key={c.href} className={c.children ? "has-flyout" : undefined}>
+                        <Link href={c.href} onClick={() => setOpen(false)}>
+                          {c.label}
+                        </Link>
+                        {c.children && (
+                          <div className="flyout">
+                            {c.children.map((sub) => (
+                              <Link
+                                href={sub.href}
+                                key={sub.href}
+                                className={sub.href === c.href ? "all" : undefined}
+                                onClick={() => setOpen(false)}
+                              >
+                                {sub.label}
+                              </Link>
+                            ))}
+                          </div>
+                        )}
+                      </div>
                     ))}
                   </div>
                 </div>

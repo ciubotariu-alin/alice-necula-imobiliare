@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { posts } from "@/data/posts";
+import { storyIsDraft } from "@/data/caseStudy";
 import { absoluteUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -10,9 +11,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/", priority: 1.0, freq: "weekly" },
     { path: "/despre", priority: 0.8, freq: "monthly" },
     { path: "/portofoliu", priority: 0.9, freq: "weekly" },
+    { path: "/portofoliu/active", priority: 0.8, freq: "weekly" },
+    { path: "/portofoliu/vandute", priority: 0.7, freq: "monthly" },
     { path: "/proprietari", priority: 0.8, freq: "monthly" },
     { path: "/servicii", priority: 0.8, freq: "monthly" },
     { path: "/experienta-de-vanzare", priority: 0.7, freq: "monthly" },
+    { path: "/povestile-clientilor", priority: 0.7, freq: "monthly" },
+    // Studiul de caz intră în sitemap abia când are toate datele reale.
+    ...(storyIsDraft
+      ? []
+      : [{ path: "/povestile-clientilor/studiu-de-caz-primaverii", priority: 0.7, freq: "monthly" as const }]),
+    { path: "/recenzii", priority: 0.6, freq: "weekly" },
+    { path: "/intrebari-frecvente", priority: 0.6, freq: "monthly" },
     { path: "/blog", priority: 0.7, freq: "weekly" },
     { path: "/contact", priority: 0.6, freq: "yearly" },
   ];

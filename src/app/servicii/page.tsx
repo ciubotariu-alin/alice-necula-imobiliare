@@ -104,7 +104,7 @@ export default function ServiciiPage() {
                 Contactează-mă
               </Link>
               <Link href="/experienta-de-vanzare" className="btn btn-outline">
-                Experiența de vânzare
+                Experiența clientului
               </Link>
             </div>
           </div>

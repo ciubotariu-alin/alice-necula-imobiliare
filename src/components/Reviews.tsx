@@ -10,7 +10,7 @@ function Stars({ n }: { n: number }) {
   );
 }
 
-export default async function Reviews() {
+export default async function Reviews({ limit = 4 }: { limit?: number }) {
   const { rating, total, reviews } = await getReviews();
 
   return (
@@ -26,7 +26,7 @@ export default async function Reviews() {
         </div>
       </div>
       <div className="reviews-row">
-        {reviews.slice(0, 4).map((r) => (
+        {reviews.slice(0, limit).map((r) => (
           <article className="review-card" key={r.author + r.date}>
             <div className="review-top">
               <span className="avatar">{r.initial}</span>
