@@ -1,9 +1,7 @@
 {
   "hero": "/images/alice-hero.jpg",
-  "aliceHome": "/images/alice-necula-0743.jpg",
   "aliceAbout": "/images/alice-necula-0743.jpg",
   "featureExperienta": "/images/casa-6379-detalii.jpg",
-  "featureProprietati": "",
-  "featureBlog": "/images/casa-6450-detalii.jpg",
-  "featureServicii": "/images/63a19bce-b6a2-4f94-b758-54572869d21a.jpeg"
+  "featureServicii": "/images/63a19bce-b6a2-4f94-b758-54572869d21a.jpeg",
+  "featureBlog": "/images/casa-6450-detalii.jpg"
 }
