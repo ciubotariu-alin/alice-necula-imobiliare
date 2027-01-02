@@ -27,7 +27,9 @@ export const soldProperties: Property[] = [
   ...active.filter((p) => p.status === "vandut"),
 ];
 
-const plain = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+// „Piața Victoriei” și „P-ța Victoriei” țin de zona Victoriei.
+const plain = (s: string) =>
+  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/, (piata|p-ta) /g, ", ");
 
 /** Proprietățile unei zone, active și vândute. Contează zona aleasă în /admin; dacă lipsește, sfârșitul locației. */
 export const propertiesIn = (slug: string, name: string) =>

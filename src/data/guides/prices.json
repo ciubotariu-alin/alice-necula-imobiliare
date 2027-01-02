@@ -3,6 +3,9 @@
   "avg": 2251,
   "offers": 15,
   "yoy": 0.3,
+  "note": [
+   "Alte surse indică valori diferite pentru această zonă. Pentru o locuință anume, cere o evaluare."
+  ],
   "rows": [
    {
     "type": "Apartamente, toate",
@@ -369,6 +372,9 @@
   "avg": 3562,
   "offers": 60,
   "yoy": 8.9,
+  "note": [
+   "Alte surse indică valori diferite pentru această zonă. Pentru o locuință anume, cere o evaluare."
+  ],
   "rows": [
    {
     "type": "Apartamente, toate",
@@ -452,6 +458,9 @@
   "avg": 2751,
   "offers": 9,
   "yoy": null,
+  "note": [
+   "Alte surse indică valori diferite pentru această zonă. Pentru o locuință anume, cere o evaluare."
+  ],
   "rows": [
    {
     "type": "Apartamente, toate",
@@ -653,12 +662,31 @@
   ]
  },
  "victoriei": {
-  "avg": 2615,
-  "offers": 17,
-  "yoy": -12.7,
+  "avg": 2745,
+  "offers": 21,
+  "yoy": null,
+  "note": [
+   "Media reunește zonele „Victoriei” (17 oferte) și „Piața Victoriei” (4 oferte), pe care sursa le publică separat.",
+   "Detaliile pe tipuri, istoricul și chiriile sunt doar pentru „Victoriei”.",
+   "Sunt puține oferte, așa că mediile sunt orientative."
+  ],
   "rows": [
    {
     "type": "Apartamente, toate",
+    "avg": "223.500 €",
+    "sqm": "2.745 €",
+    "range": "–",
+    "n": 21
+   },
+   {
+    "type": "Apartamente din Piața Victoriei",
+    "avg": "273.800 €",
+    "sqm": "3.296 €",
+    "range": "–",
+    "n": 4
+   },
+   {
+    "type": "Apartamente din restul zonei",
     "avg": "211.600 €",
     "sqm": "2.615 €",
     "range": "2.163 – 3.000 €",
