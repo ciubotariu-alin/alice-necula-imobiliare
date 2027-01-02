@@ -15,7 +15,7 @@ export const neighborhoods: Neighborhood[] = data.items as unknown as Neighborho
 // Cartierele care au ghid propriu, în src/app/cartiere/. Celelalte duc la lista din Proprietăți.
 export const guides = [
   "bucurestii-noi", "aviatiei", "baneasa", "damaroaia", "domenii", "floreasca", "grivita", "pajura", "sisesti", "1-mai",
-  "vatra-noua", "victoriei",
+  "straulesti", "vatra-noua", "victoriei",
 ];
 export const hoodHref = (slug: string) => (guides.includes(slug) ? `/cartiere/${slug}` : `/portofoliu#${slug}`);
 

@@ -1,6 +1,6 @@
 # Ghidurile de cartier
 
-Fiecare zonă din „Zonele mele” cu ghid are o pagină la `/cartiere/<slug>`. Zonele fără ghid (acum, Străulești) rămân doar în listă.
+Fiecare zonă din „Zonele mele” cu ghid are o pagină la `/cartiere/<slug>`. Acum, toate zonele au ghid. Una nouă rămâne doar în listă până i se scrie ghidul.
 
 ## Unde se află datele
 
@@ -29,7 +29,7 @@ Sub 20 de oferte, pagina avertizează singură că media este orientativă.
 
 ## Ce trebuie revăzut periodic
 
-- Proiectele: M6, liniile de tramvai, Pasajul Victoriei, Podul Băneasa, piețele Sectorului 1, Vastint, Griro.
+- Proiectele: M6, liniile de tramvai, Pasajul Victoriei, Podul Băneasa, piețele Sectorului 1, Vastint, Griro, Promenada Verde (Străulești).
 - Taxele, în fiecare ianuarie (`taxChecks` din `common.ts`).
 
 ## Un ghid nou
@@ -48,4 +48,4 @@ Sub 20 de oferte, pagina avertizează singură că media este orientativă.
 - Pajura și Vatra Nouă nu au poză: nu am găsit una potrivită, cu licență liberă.
 - Dămăroaia nu are poză în antet, doar în secțiunea de istorie.
 - Vatra Nouă nu are preț mediu propriu și nici istorie documentată. Sisești nu are secțiune de istorie.
-- Grivița nu are preț pentru ianuarie 2026, deci nici variație anuală.
+- Grivița și Străulești nu au preț pentru ianuarie 2026, deci nici variație anuală.
