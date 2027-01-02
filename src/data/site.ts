@@ -65,6 +65,7 @@ export const nav: NavItem[] = [
           { label: "Toate situațiile", href: "/situatii" },
           { label: "Vânzare din străinătate", href: "/la-distanta" },
           { label: "Casă moștenită", href: "/casa-mostenita" },
+          { label: "Casă cu teren", href: "/casa-cu-teren" },
           { label: "Vând și cumpăr", href: "/vand-si-cumpar" },
           { label: "Am încercat deja", href: "/am-incercat-deja" },
           { label: "Încă locuiesc în casă", href: "/locuiesc-in-casa" },

@@ -119,7 +119,7 @@ export default function HomePage() {
           </div>
           <ul>
             {withPage.map((s) => (
-              <li key={s.id}><Link href={s.href!}>{s.quote} <span aria-hidden="true">→</span></Link></li>
+              <li key={s.id}><Link href={s.href}>{s.quote} <span aria-hidden="true">→</span></Link></li>
             ))}
           </ul>
         </div>

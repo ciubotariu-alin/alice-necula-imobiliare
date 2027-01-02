@@ -1,0 +1,134 @@
+/* Pagina /casa-cu-teren. Se sprijină pe distanta.css (.ld) și pe .ab din globals.css. */
+.ct-states,
+.ct-plan {
+  position: relative;
+  width: 100%;
+  margin: 44px 0 0;
+  padding: 0;
+  list-style: none;
+  background: #fff;
+  border-top: 3px solid var(--accent);
+  box-shadow: var(--shadow-lg);
+}
+
+/* După starea casei */
+.ct-states {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.ct-states li {
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  gap: 0;
+}
+.ct-states li + li {
+  border-left: 1px solid var(--line);
+}
+.ct-states h3 {
+  margin: 0;
+  padding: 28px clamp(20px, 3vw, 38px) 18px;
+  font-size: clamp(1.5rem, 2.4vw, 1.9rem);
+  font-weight: 400;
+}
+.ct-states p {
+  margin: 0;
+  padding: 16px clamp(20px, 3vw, 38px) 20px;
+  border-top: 1px solid var(--line);
+  font-size: 1.15rem;
+}
+.ct-states p:last-child {
+  background: var(--cream);
+}
+.ct-states b {
+  display: block;
+  color: var(--accent-dark);
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Planul curții */
+.ct-plan {
+  display: grid;
+  margin-top: -78px;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+}
+.ct-plan svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  align-self: center;
+  padding: clamp(14px, 2.4vw, 32px);
+}
+.ct-plan path {
+  stroke-width: 2.5;
+}
+.ct-plan .lot {
+  fill: var(--cream);
+  stroke: #241c1a;
+}
+.ct-plan .deed {
+  fill: none;
+  stroke: var(--accent);
+  stroke-dasharray: 9 7;
+}
+.ct-plan .house {
+  fill: #241c1a;
+}
+.ct-plan .new {
+  fill: var(--accent);
+  fill-opacity: 0.3;
+  stroke: var(--accent-dark);
+  stroke-dasharray: 5 4;
+}
+.ct-plan text {
+  fill: var(--accent-dark);
+  font-size: 32px;
+  text-anchor: middle;
+}
+.ct-plan .house ~ text:nth-of-type(2) {
+  fill: #fff;
+}
+.ct-plan ol {
+  margin: 0;
+  padding: clamp(14px, 2vw, 26px) clamp(20px, 3vw, 40px) clamp(14px, 2vw, 26px) 0;
+  list-style: none;
+  counter-reset: loc;
+}
+.ct-plan li {
+  position: relative;
+  padding: 15px 0 15px 44px;
+  counter-increment: loc;
+}
+.ct-plan li + li {
+  border-top: 1px solid var(--line);
+}
+.ct-plan li::before {
+  content: counter(loc);
+  position: absolute;
+  top: 9px;
+  left: 4px;
+  color: var(--accent);
+  font-size: 2rem;
+  line-height: 1.2;
+}
+.ab .ct-plan h2 {
+  margin: 0 0 2px;
+  font-size: 1.5rem;
+}
+.ct-plan p {
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .ct-states,
+  .ct-plan {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ct-states li + li {
+    border-top: 3px solid var(--cream-dark);
+    border-left: 0;
+  }
+  .ct-plan ol {
+    padding-left: 20px;
+  }
+}

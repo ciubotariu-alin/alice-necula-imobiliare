@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { absoluteUrl } from "@/lib/seo";
 import { site } from "./site";
 
-// Pagina-mamă /situatii: fiecare situație duce la pagina ei sau, până există una, la formular.
+// Pagina-mamă /situatii: fiecare situație duce la pagina ei.
 const title = "Cum vinzi casa în București, după situația ta";
 const description =
   "Ai moștenit casa, locuiești în altă țară, vinzi ca să cumperi sau ai încercat deja? Vezi cu ce începi în situația ta, la o vânzare în București.";
@@ -24,8 +24,7 @@ export type Situation = {
   quote: string;
   /** Primul pas. */
   first: string;
-  /** Lipsește cât timp situația nu are pagină proprie. */
-  href?: string;
+  href: string;
   cta?: string;
 };
 
@@ -75,6 +74,8 @@ export const situations: Situation[] = [
     id: "teren",
     quote: "Vând o casă cu teren.",
     first: "Comparăm ce scrie în acte cu ce este pe teren.",
+    href: "/casa-cu-teren",
+    cta: "Cum vinzi o casă cu teren",
   },
   {
     id: "discretie",
@@ -86,7 +87,7 @@ export const situations: Situation[] = [
 ];
 
 /** Câte o situație pentru fiecare pagină; cele cu # duc la o secțiune a alteia. */
-export const withPage = situations.filter((s) => s.href && !s.href.includes("#"));
+export const withPage = situations.filter((s) => !s.href.includes("#"));
 
 export const groups = [
   { title: "Casa și actele", text: "Când casa vine cu o poveste sau cu hârtii de lămurit.", ids: ["mostenire", "teren"] },
@@ -104,7 +105,7 @@ export const situationsPageSchema = {
   publisher: { "@id": absoluteUrl("/#agent") },
   mainEntity: {
     "@type": "ItemList",
-    itemListElement: withPage.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.cta, url: absoluteUrl(s.href!) })),
+    itemListElement: withPage.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.cta, url: absoluteUrl(s.href) })),
   },
 };
 
