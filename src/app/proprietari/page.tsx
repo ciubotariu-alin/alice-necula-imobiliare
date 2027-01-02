@@ -77,21 +77,9 @@ export default async function ProprietariPage() {
               Vezi experiența clientului
             </Link>
             <p style={{ margin: "24px 0 0", fontSize: "1.15rem" }}>
-              Locuiești în altă țară? Vezi{" "}
-              <Link href="/la-distanta" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
-                cum vinzi o locuință din București din străinătate
-              </Link>
-              . Ai moștenit o casă? Vezi{" "}
-              <Link href="/casa-mostenita" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
-                cum se vinde o casă moștenită
-              </Link>
-              . Vinzi ca să cumperi alta? Vezi{" "}
-              <Link href="/vand-si-cumpar" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
-                ce faci întâi
-              </Link>
-              . Ai încercat deja? Vezi{" "}
-              <Link href="/am-incercat-deja" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
-                cum reluăm vânzarea
+              Fiecare vânzare începe altfel. Vezi{" "}
+              <Link href="/situatii" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
+                cu ce începem în situația ta
               </Link>
               .
             </p>

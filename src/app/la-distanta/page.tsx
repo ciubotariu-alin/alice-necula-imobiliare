@@ -20,6 +20,7 @@ export default function Page() {
           faqSchema([remoteAnswer, ...remoteFaqs]),
           breadcrumbSchema([
             { name: "Acasă", path: "/" },
+            { name: "Situația ta", path: "/situatii" },
             { name: "Vânzare din străinătate", path: "/la-distanta" },
           ]),
         ]}

@@ -147,6 +147,7 @@ export default function Page() {
           faqSchema([inheritedAnswer, ...inheritedFaqs]),
           breadcrumbSchema([
             { name: "Acasă", path: "/" },
+            { name: "Situația ta", path: "/situatii" },
             { name: "Casă moștenită", path: "/casa-mostenita" },
           ]),
         ]}

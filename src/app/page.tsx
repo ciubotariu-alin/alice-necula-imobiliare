@@ -11,6 +11,8 @@ import PropertyCard from "@/components/PropertyCard";
 import Reviews from "@/components/Reviews";
 import ContactForm from "@/components/ContactForm";
 import JsonLd from "@/components/JsonLd";
+import "@/styles/situatii.css";
+import { withPage } from "@/data/situations";
 import { faqs } from "@/data/faq";
 import { faqSchema } from "@/lib/seo";
 
@@ -104,6 +106,22 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* SITUAȚII */}
+      <section className="section navy">
+        <div className="container st-home">
+          <div>
+            <h2>Fiecare vânzare începe altfel. <em>A ta cum începe?</em></h2>
+            <p>Primul pas depinde de ce se întâmplă acum în viața ta, nu doar de casă.</p>
+            <Link href="/situatii" className="btn btn-primary">Vezi toate situațiile</Link>
+          </div>
+          <ul>
+            {withPage.map((s) => (
+              <li key={s.id}><Link href={s.href!}>{s.quote} <span aria-hidden="true">→</span></Link></li>
+            ))}
+          </ul>
         </div>
       </section>
 
