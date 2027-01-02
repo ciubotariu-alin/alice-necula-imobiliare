@@ -85,6 +85,7 @@ export default function Page() {
             <p className="ld-links">
               Vezi și <Link href="/experienta-de-vanzare">cum decurge o vânzare</Link> sau{" "}
               <Link href="/servicii">ce cuprind serviciile mele</Link>.
+              Casa vine dintr-o moștenire? Vezi <Link href="/casa-mostenita">cum se vinde o casă moștenită</Link>.
             </p>
           </div>
           <dl className="ab-values">
