@@ -108,6 +108,7 @@ export default function Page() {
           faqSchema([retryAnswer, ...retryFaqs]),
           breadcrumbSchema([
             { name: "Acasă", path: "/" },
+            { name: "Situația ta", path: "/situatii" },
             { name: "Am încercat deja", path: "/am-incercat-deja" },
           ]),
         ]}

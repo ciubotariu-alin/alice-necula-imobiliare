@@ -39,16 +39,18 @@ export function RemoteFaq({
         ))}
       </div>
       <p className="ld-note">{remoteNote}{updated && ` Verificat în ${updated}.`}</p>
-      <p className="ld-note">
-        Surse:{" "}
-        {sources.map((s, i) => (
-          <span key={s.href}>
-            {i > 0 && "; "}
-            <a href={s.href} target="_blank" rel="noreferrer">{s.label}</a>
-          </span>
-        ))}
-        .
-      </p>
+      {sources.length > 0 && (
+        <p className="ld-note">
+          Surse:{" "}
+          {sources.map((s, i) => (
+            <span key={s.href}>
+              {i > 0 && "; "}
+              <a href={s.href} target="_blank" rel="noreferrer">{s.label}</a>
+            </span>
+          ))}
+          .
+        </p>
+      )}
     </div>
   );
 }
