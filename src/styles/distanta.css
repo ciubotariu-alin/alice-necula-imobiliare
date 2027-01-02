@@ -1,0 +1,177 @@
+/* Pagina /la-distanta. Culorile, titlurile (.ab) și listele vin din globals.css. */
+.ld #start {
+  scroll-margin-top: 40px;
+}
+.ld h3 {
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+.ld p,
+.ld dd,
+.ld li {
+  text-wrap: pretty;
+}
+.ld .ab-hero h1 {
+  max-width: 22ch;
+}
+.ld-intro {
+  max-width: 62ch;
+  margin: 20px 0 0;
+  font-size: 1.25rem;
+}
+.ld-note {
+  margin: 28px 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* Cele două liste, lipite sub banda cu orele */
+.ld-lists {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: #fff;
+  border-top: 1px solid var(--line);
+  box-shadow: var(--shadow-lg);
+}
+.ld-lists > div {
+  padding: clamp(26px, 4vw, 48px);
+}
+.ld-lists > div + div {
+  background: var(--cream);
+}
+.ab .ld-lists h2 {
+  margin: 0 0 4px;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+}
+.ld-lists p {
+  color: var(--muted);
+}
+.ld-lists ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ld-lists li {
+  padding: 12px 0;
+  border-top: 1px solid var(--cream-dark);
+  font-size: 1.2rem;
+}
+.ld-answer {
+  max-width: 900px;
+  margin: 72px auto 0;
+}
+.ab .ld-answer h2 {
+  margin-bottom: 14px;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+}
+.ld-answer p {
+  margin: 0;
+  font-size: 1.25rem;
+}
+.ld-links {
+  margin: 20px 0 0;
+}
+.ld-links a,
+.ld-note a {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ld-four {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 44px;
+}
+.ld-four > div {
+  padding-top: 18px;
+  border-top: 2px solid var(--accent);
+}
+.ld-four p {
+  margin: 0;
+}
+.ld-side {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 40px clamp(32px, 6vw, 88px);
+  align-items: start;
+}
+.ld-side .ab-values {
+  margin-top: 0;
+}
+.ld-sheet {
+  margin: 0;
+}
+.ld-sheet > div {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 18px;
+  padding: 14px 0;
+  border-top: 1px solid var(--cream-dark);
+}
+.ld-sheet dt {
+  color: var(--accent-dark);
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+.ld-sheet dd {
+  margin: 0;
+}
+
+/* Ora de acum în câteva orașe, peste marginea antetului */
+.ld-clock {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  z-index: 1;
+  margin: -78px 0 0;
+  padding: 0;
+  list-style: none;
+  background: #fff;
+  border-top: 3px solid var(--accent);
+}
+.ld-clock li {
+  padding: 24px clamp(12px, 2vw, 28px);
+}
+.ld-clock li + li {
+  border-left: 1px solid var(--line);
+}
+.ld-clock li:first-child {
+  background: var(--cream);
+}
+.ld-clock b {
+  display: block;
+  color: var(--accent);
+  font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+  font-weight: 400;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 860px) {
+  .ld-four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ld-side {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ld-clock {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ld-clock li:nth-child(4) {
+    border-left: 0;
+  }
+  .ld-clock li:nth-child(n + 4) {
+    border-top: 1px solid var(--line);
+  }
+}
+@media (max-width: 620px) {
+  .ld-lists,
+  .ld-four {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ld-sheet > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}

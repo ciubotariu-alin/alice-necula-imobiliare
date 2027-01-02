@@ -211,6 +211,8 @@ export default async function DesprePage() {
               </details>
             ))}
           </div>
+          <Link href="/la-distanta" className="ab-more">Cum vinzi când locuiești în altă țară →</Link>
+          <br />
           <Link href="/intrebari-frecvente" className="ab-more">Mai multe întrebări frecvente →</Link>
         </div>
       </section>
