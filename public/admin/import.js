@@ -9,8 +9,8 @@
     ".imp *{box-sizing:border-box}" +
     ".imp p{margin:0 0 16px}" +
     ".imp label,.imp .lbl{display:block;font-weight:600;margin-bottom:6px}" +
-    ".imp input[type=text],.imp input[type=number]{width:100%;padding:10px 12px;font:inherit;color:inherit;background:transparent;border:1px solid #8a8a8a;border-radius:6px}" +
-    ".imp input:focus-visible,.imp button:focus-visible{outline:3px solid #ac614b;outline-offset:2px}" +
+    ".imp input[type=text],.imp input[type=number],.imp select{width:100%;padding:10px 12px;font:inherit;color:inherit;background:transparent;border:1px solid #8a8a8a;border-radius:6px}" +
+    ".imp input:focus-visible,.imp select:focus-visible,.imp button:focus-visible{outline:3px solid #ac614b;outline-offset:2px}" +
     ".imp button{font:inherit;cursor:pointer;color:inherit;background:transparent;border:1px solid #8a8a8a;border-radius:6px;padding:10px 18px}" +
     ".imp button:disabled{opacity:.55;cursor:default}" +
     ".imp button.main{background:#ac614b;border-color:#ac614b;color:#fff;font-weight:600}" +
@@ -94,7 +94,7 @@
       var self = this;
       var s = this.state;
       this.setState({ busy: "save", error: "" });
-      post("/api/import/save", Object.assign({}, s.item, { photos: undefined, kind: s.kind, photo: s.photo })).then(
+      post("/api/import/save", Object.assign({}, s.item, { photos: undefined, zones: undefined, kind: s.kind, photo: s.photo })).then(
         function () {
           self.setState({ busy: "", saved: true });
         },
@@ -127,6 +127,28 @@
             self.set(name, e.target.value);
           },
         }),
+      );
+    },
+    zoneField: function () {
+      var self = this;
+      return h(
+        "div",
+        { className: "wide", key: "neighborhood" },
+        h("label", { htmlFor: "imp-neighborhood" }, "Zonă (în pagina căreia apare)"),
+        h(
+          "select",
+          {
+            id: "imp-neighborhood",
+            value: this.state.item.neighborhood,
+            onChange: function (e) {
+              self.set("neighborhood", e.target.value);
+            },
+          },
+          h("option", { value: "" }, "Altă zonă, fără pagină"),
+          this.state.item.zones.map(function (z) {
+            return h("option", { key: z.slug, value: z.slug }, z.name);
+          }),
+        ),
       );
     },
     check: function (name, label) {
@@ -178,6 +200,7 @@
           { className: "grid" },
           this.field("title", "Titlu", "text", true),
           this.field("location", "Locație", "text", true),
+          this.zoneField(),
           this.field("price", s.kind === "sold" ? "Preț (gol = nu apare)" : "Preț", "text"),
           this.field("rooms", "Camere", "number"),
           this.field("baths", "Băi", "number"),

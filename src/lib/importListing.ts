@@ -32,6 +32,9 @@ export class ImportError extends Error {
 export const slugify = (text: string) =>
   text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
+/** Zonele din /admin, pentru lista din „Importă din link”. */
+export const zones = neighborhoods.items.map(({ slug, name }) => ({ slug, name }));
+
 // Site-ul vechi scrie fără diacritice. Cartierele din /admin au deja numele corecte.
 const properNames = new Map(
   [

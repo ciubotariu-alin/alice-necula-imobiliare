@@ -21,6 +21,19 @@
     ></script>
     <script src="/admin/import.js"></script>
     <script>
+      // Zona unei proprietăți, aleasă din „Cartiere”. După ea apare proprietatea în pagina zonei.
+      const zoneField = {
+        name: "neighborhood",
+        label: "Zonă",
+        widget: "relation",
+        collection: "cartiere",
+        file: "lista",
+        value_field: "items.*.slug",
+        display_fields: ["items.*.name"],
+        search_fields: ["items.*.name"],
+        required: false,
+        hint: "Proprietatea apare automat în pagina zonei alese. Lasă gol dacă zona nu e în listă.",
+      };
       CMS.init({
         config: {
           load_config_file: false,
@@ -65,7 +78,7 @@
                         { name: "image", label: "Fotografie", widget: "image", required: false },
                         { name: "price", label: "Preț", widget: "string", hint: "ex: 120.000 € sau 465 €/mp" },
                         { name: "location", label: "Locație", widget: "string", hint: "ex: București, Pipera" },
-                        { name: "neighborhood", label: "Cartier (identificator)", widget: "string", hint: "litere mici, fără spații — ex: pipera" },
+                        zoneField,
                         { name: "rooms", label: "Camere", widget: "number", default: 0, value_type: "int", min: 0 },
                         { name: "baths", label: "Băi", widget: "number", default: 0, value_type: "int", min: 0 },
                         { name: "surface", label: "Suprafață (mp)", widget: "number", default: 0, value_type: "int", min: 0 },
@@ -106,6 +119,7 @@
                         { name: "title", label: "Titlu", widget: "string", hint: "ex: Domenii – apartament 3 camere" },
                         { name: "image", label: "Fotografie", widget: "image", required: false },
                         { name: "location", label: "Locație", widget: "string", hint: "ex: București, Domenii" },
+                        zoneField,
                         { name: "price", label: "Preț", widget: "string", required: false, hint: "ex: 120.000 €. Lasă gol dacă nu vrei să apară." },
                         { name: "rooms", label: "Camere", widget: "number", default: 0, value_type: "int", min: 0, required: false, hint: "0 = nu apare" },
                         { name: "baths", label: "Băi", widget: "number", default: 0, value_type: "int", min: 0, required: false, hint: "0 = nu apare" },
