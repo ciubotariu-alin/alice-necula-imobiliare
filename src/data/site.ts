@@ -60,6 +60,7 @@ export const nav: NavItem[] = [
       { label: "Experiența clientului", href: "/experienta-de-vanzare" },
       { label: "Vânzare din străinătate", href: "/la-distanta" },
       { label: "Casă moștenită", href: "/casa-mostenita" },
+      { label: "Vând și cumpăr", href: "/vand-si-cumpar" },
     ],
   },
   {
@@ -98,6 +99,7 @@ export const footerNav: NavLink[] = [
   { label: "Experiența clientului", href: "/experienta-de-vanzare" },
   { label: "Vânzare din străinătate", href: "/la-distanta" },
   { label: "Casă moștenită", href: "/casa-mostenita" },
+  { label: "Vând și cumpăr", href: "/vand-si-cumpar" },
   { label: "Servicii", href: "/servicii" },
   { label: "Proprietăți", href: "/portofoliu" },
   { label: "Despre Alice", href: "/despre" },
