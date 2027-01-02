@@ -80,6 +80,8 @@ export const situations: Situation[] = [
     id: "discretie",
     quote: "Nu vreau să se știe că vând eu.",
     first: "Hotărâm ce nu se vede în fotografii și în anunț.",
+    href: "/discretie",
+    cta: "Cum vinzi fără numele tău în anunț",
   },
 ];
 

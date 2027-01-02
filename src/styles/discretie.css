@@ -1,0 +1,57 @@
+/* Pagina /discretie. Se sprijină pe distanta.css (.ld) și pe .ab din globals.css. */
+.dc-talk {
+  position: relative;
+  margin: -78px 0 0;
+  padding: 0;
+  list-style: none;
+  background: #fff;
+  border-top: 3px solid var(--accent);
+  box-shadow: var(--shadow-lg);
+}
+
+.dc-talk > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+}
+.dc-talk > div + div {
+  border-top: 1px solid var(--line);
+}
+.dc-talk dt,
+.dc-talk dd {
+  margin: 0;
+  padding: 28px clamp(20px, 3.4vw, 46px);
+  line-height: 1.3;
+}
+.dc-talk dt {
+  color: #111;
+  font-size: clamp(1.4rem, 2.3vw, 1.8rem);
+}
+.dc-talk dd {
+  background: var(--cream);
+  color: var(--accent-dark);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-style: italic;
+}
+.dc-law {
+  display: block;
+  color: var(--muted);
+}
+.dc-law span {
+  white-space: nowrap;
+}
+.dc-law a {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .dc-talk > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dc-talk dt {
+    padding-bottom: 14px;
+  }
+  .dc-talk dd {
+    padding-block: 16px 22px;
+  }
+}
