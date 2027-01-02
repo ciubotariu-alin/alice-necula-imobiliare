@@ -26,7 +26,7 @@ export const victoriei: Guide = {
   housing: [
     { period: "Până în 1940", title: "Case și vile vechi", text: "Pe Calea Victoriei și pe străzile din jur. Unele sunt monumente istorice, ceea ce schimbă regulile de renovare și de vânzare." },
     { period: "1987–1994", title: "Blocurile din piață", text: "Ansamblurile mari din sudul pieței, începute în 1987 și terminate între 1992 și 1994." },
-    { period: "Ianuarie 2027", title: "Ce se vinde acum", text: "16 din cele 17 apartamente scoase la vânzare erau în clădiri construite până în 2009." },
+    { period: "Ianuarie 2027", title: "Ce se vinde acum", text: "În afara pieței, 16 din cele 17 apartamente scoase la vânzare erau în clădiri construite până în 2009." },
   ],
   history: {
     title: "De la drum de promenadă la centru de putere",
@@ -84,7 +84,7 @@ export const victoriei: Guide = {
   ],
   faqs: [
     { q: "Ce magistrale de metrou trec prin Piața Victoriei?", a: "M1 și M2. Gara de Nord, unde oprește și M4, este la circa un kilometru." },
-    { q: "De ce a scăzut prețul cerut în zona Victoriei?", a: "Media din ianuarie 2027 este mai mică decât cea de acum un an, dar vine din doar 17 oferte. Câteva apartamente scumpe care ies de pe piață schimbă mult media, așa că nu înseamnă neapărat că fiecare locuință s-a ieftinit." },
+    { q: "De ce a scăzut prețul cerut în zona Victoriei?", a: "Fără ofertele din piață, media din ianuarie 2027 este cu 12,7% mai mică decât cea de acum un an, dar vine din doar 17 oferte. Câteva apartamente scumpe care ies de pe piață schimbă mult media, așa că nu înseamnă neapărat că fiecare locuință s-a ieftinit." },
     { q: "Se închide Pasajul Victoriei?", a: "Consolidarea lui are finanțare, dar data de început nu era anunțată la 1 ianuarie 2027. Lucrările sunt estimate la 28 de luni, cu tot cu proiectarea." },
   ],
   sources: [

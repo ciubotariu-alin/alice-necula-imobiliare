@@ -21,6 +21,10 @@ Fiecare zonă din „Zonele mele” cu ghid are o pagină la `/cartiere/<slug>`.
 3. Schimbă `updated` în `common.ts`. Textele „ianuarie 2027” din șablon se iau de acolo. Lead-ul, tabelul, graficele și întrebările despre preț se generează singure.
 4. Caută `ianuarie 2027` și `ianuarie 2026` în `src/data/guides/`, `src/components/HoodGuide.tsx` și `src/data/bucurestiiNoi.ts`: câteva texte citează cifre de atunci.
 
+La Victoriei, `avg`, `offers` și primul rând din tabel reunesc indicii `victoriei` și `p-ta-victoriei` (al doilea, din `p-ta-victoriei.json`), ca medie ponderată cu numărul de oferte. Restul rândurilor, istoricul și chiriile sunt doar din `victoriei`. Explicația de pe pagină e în `note`.
+
+Floreasca, 1 Mai și Grivița au în `note` un avertisment: în ianuarie 2027, mediile difereau de Indicele Imobiliare.ro (Floreasca și 1 Mai mai mici, Grivița mai mare). Șterge-l dacă la actualizare sursele se apropie. Cifrele Imobiliare.ro sunt doar pentru comparație: termenii lor par să nu permită preluarea, iar intervalele din tabel sunt trepte comune mai multor cartiere.
+
 Sub 20 de oferte, pagina avertizează singură că media este orientativă.
 
 ## Ce trebuie revăzut periodic

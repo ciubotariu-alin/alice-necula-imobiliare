@@ -13,7 +13,7 @@ import type { Guide, Photo } from "@/data/guides/types";
 import { propertiesIn } from "@/data/properties";
 import { breadcrumbSchema, faqSchema } from "@/lib/seo";
 
-type Price = (typeof prices)["domenii"];
+type Price = (typeof prices)["domenii"] & { note?: string[] };
 type Section = { id?: string; menu?: string; body: ReactNode };
 
 const Figure = ({ photo }: { photo: Photo }) => (
@@ -50,7 +50,7 @@ export default function HoodGuide({ guide: g }: { guide: Guide }) {
                 q: `Cât se cere pe chirie ${g.inName}?`,
                 a:
                   `În ${updated.label}, conform oferteimobiliare.ro, chiria medie cerută era de ` +
-                  price.rent.map((r) => `${r.avg.replace("/lună", "pe lună")} pentru ${r.type.replace("Apartamente cu ", "")}`).join(" și ") +
+                  price.rent.map((r) => `${r.avg.replace("/lună", " pe lună")} pentru ${r.type.replace("Apartamente cu ", "")}`).join(" și ") +
                   ".",
               },
             ]
@@ -77,6 +77,7 @@ export default function HoodGuide({ guide: g }: { guide: Guide }) {
         text={[
           `Conform oferteimobiliare.ro, ${updated.label}.`,
           "Sunt prețuri cerute în anunțuri, nu prețuri de tranzacție. Prețul final este de obicei mai mic.",
+          ...(price?.note ?? []),
           ...(price && price.offers < 20
             ? [`Calculul se bazează pe doar ${price.offers} oferte, așa că mediile sunt orientative.`]
             : []),

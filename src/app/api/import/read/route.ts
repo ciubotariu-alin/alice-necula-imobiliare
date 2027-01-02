@@ -8,7 +8,8 @@ export async function POST(req: NextRequest) {
     await requireEditor(req);
     const body = await req.json().catch(() => ({}));
     const listing = await readListing(body?.url);
-    const zone = slugify(listing.location.split(",").pop() ?? "");
+    // „Piața Victoriei” ține de zona Victoriei.
+    const zone = slugify(listing.location.split(",").pop() ?? "").replace(/^(piata|p-ta)-/, "");
     return NextResponse.json({ ...listing, zones, neighborhood: zones.some((z) => z.slug === zone) ? zone : "" });
   } catch (error) {
     if (error instanceof ImportError) return NextResponse.json({ error: error.message }, { status: error.status });
