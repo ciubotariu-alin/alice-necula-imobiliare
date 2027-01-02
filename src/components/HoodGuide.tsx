@@ -10,13 +10,11 @@ import { commonSources, priceNames, taxChecks, updated } from "@/data/guides/com
 import photos from "@/data/guides/photos.json";
 import prices from "@/data/guides/prices.json";
 import type { Guide, Photo } from "@/data/guides/types";
-import { listedProperties, soldProperties } from "@/data/properties";
+import { propertiesIn } from "@/data/properties";
 import { breadcrumbSchema, faqSchema } from "@/lib/seo";
 
 type Price = (typeof prices)["domenii"];
 type Section = { id?: string; menu?: string; body: ReactNode };
-
-const plain = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 const Figure = ({ photo }: { photo: Photo }) => (
   <figure>
@@ -62,9 +60,7 @@ export default function HoodGuide({ guide: g }: { guide: Guide }) {
   const faqs = [...g.faqs, ...priceFaqs];
 
   // Apar doar când există proprietăți din zonă în /admin.
-  const homes = [...listedProperties, ...soldProperties].filter(
-    (p) => p.neighborhood === g.slug || plain(p.location).endsWith(`, ${plain(g.name)}`)
-  );
+  const homes = propertiesIn(g.slug, g.name);
 
   const nearby = [
     ...g.nearby.map((k) => ({ name: priceNames[k], v: prices[k].avg, hi: false })),

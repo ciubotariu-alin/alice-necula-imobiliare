@@ -6,7 +6,7 @@ import { Bars, Lines } from "@/components/GuideParts";
 import JsonLd from "@/components/JsonLd";
 import PropertyCard from "@/components/PropertyCard";
 import SectionTitle from "@/components/SectionTitle";
-import { listedProperties, soldProperties } from "@/data/properties";
+import { propertiesIn } from "@/data/properties";
 import * as g from "@/data/bucurestiiNoi";
 import { breadcrumbSchema, faqSchema } from "@/lib/seo";
 
@@ -21,9 +21,7 @@ export const metadata: Metadata = {
 
 export default function BucurestiiNoiPage() {
   // Apare doar când există proprietăți din cartier în /admin.
-  const homes = [...listedProperties, ...soldProperties].filter(
-    (p) => p.neighborhood === "bucurestii-noi" || /bucure[sș]tii noi/i.test(p.location)
-  );
+  const homes = propertiesIn("bucurestii-noi", "Bucureștii Noi");
 
   return (
     <div className="ct">

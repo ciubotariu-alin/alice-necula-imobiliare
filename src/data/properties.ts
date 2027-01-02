@@ -26,3 +26,11 @@ export const soldProperties: Property[] = [
   ...sold.map((p, i) => ({ ...p, id: `vanduta-${i}`, status: "vandut" as const, zeroCommission: false })),
   ...active.filter((p) => p.status === "vandut"),
 ];
+
+const plain = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+/** Proprietățile unei zone, active și vândute. Contează zona aleasă în /admin; dacă lipsește, sfârșitul locației. */
+export const propertiesIn = (slug: string, name: string) =>
+  [...listedProperties, ...soldProperties].filter((p) =>
+    p.neighborhood ? p.neighborhood === slug : plain(p.location).endsWith(`, ${plain(name)}`)
+  );

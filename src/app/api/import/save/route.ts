@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import sharp from "sharp";
 import { commitFiles, readFiles, requireEditor } from "@/lib/contentRepo";
-import { ImportError, readListing, readPhoto, slugify } from "@/lib/importListing";
+import { ImportError, readListing, readPhoto, slugify, zones } from "@/lib/importListing";
 
 type Item = { id?: string; image?: string; title: string; location: string; price?: string; surface?: number };
 
@@ -20,6 +20,7 @@ export async function POST(req: NextRequest) {
     const common = {
       title: text(body?.title),
       location: text(body?.location),
+      neighborhood: zones.find((z) => z.slug === body?.neighborhood)?.slug ?? "",
       price: text(body?.price, 40),
       rooms: count(body?.rooms),
       baths: count(body?.baths),
@@ -71,7 +72,6 @@ export async function POST(req: NextRequest) {
             ...common,
             image,
             id: `oferta-${listing.id}`,
-            neighborhood: slugify(common.location.split(",").pop() ?? ""),
             status: "de-vanzare",
             zeroCommission: Boolean(body?.zeroCommission),
           };
