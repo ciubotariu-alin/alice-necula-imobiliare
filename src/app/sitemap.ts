@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/situatii", priority: 0.8, freq: "monthly" },
     { path: "/la-distanta", priority: 0.8, freq: "monthly" },
     { path: "/casa-mostenita", priority: 0.8, freq: "monthly" },
+    { path: "/casa-cu-teren", priority: 0.8, freq: "monthly" },
     { path: "/vand-si-cumpar", priority: 0.8, freq: "monthly" },
     { path: "/am-incercat-deja", priority: 0.8, freq: "monthly" },
     { path: "/locuiesc-in-casa", priority: 0.8, freq: "monthly" },

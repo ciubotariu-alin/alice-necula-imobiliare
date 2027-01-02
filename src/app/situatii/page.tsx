@@ -1,18 +1,14 @@
-import type { ReactNode } from "react";
 import Link from "next/link";
 import "@/styles/distanta.css";
 import "@/styles/situatii.css";
 import JsonLd from "@/components/JsonLd";
 import { RemoteContact, RemoteFaq, Title } from "@/components/RemoteParts";
 import {
-  combos, constant, groups, situationsAnswer, situationsFaqs, situationsMeta, situationsPageSchema, type Situation,
+  combos, constant, groups, situationsAnswer, situationsFaqs, situationsMeta, situationsPageSchema,
 } from "@/data/situations";
 import { breadcrumbSchema, faqSchema } from "@/lib/seo";
 
 export const metadata = situationsMeta;
-
-const Go = ({ s, children }: { s: Situation; children: ReactNode }) =>
-  s.href ? <Link href={s.href}>{children}</Link> : <a href="#contact">{children}</a>;
 
 export default function Page() {
   return (
@@ -47,10 +43,10 @@ export default function Page() {
               <ul>
                 {g.items.map((s) => (
                   <li key={s.id}>
-                    <Go s={s}>
+                    <Link href={s.href}>
                       <strong>{s.quote}</strong>
                       <span>{s.first}</span>
-                    </Go>
+                    </Link>
                   </li>
                 ))}
               </ul>
