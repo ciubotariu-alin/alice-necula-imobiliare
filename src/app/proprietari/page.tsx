@@ -81,6 +81,10 @@ export default async function ProprietariPage() {
               <Link href="/la-distanta" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
                 cum vinzi o locuință din București din străinătate
               </Link>
+              . Ai moștenit o casă? Vezi{" "}
+              <Link href="/casa-mostenita" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
+                cum se vinde o casă moștenită
+              </Link>
               .
             </p>
           </div>

@@ -13,24 +13,35 @@ export function Title({ label, children }: { label: string; children: ReactNode 
   );
 }
 
-export function RemoteFaq() {
+type FaqProps = {
+  title?: ReactNode;
+  faqs?: { q: string; a: string }[];
+  sources?: { label: string; href: string }[];
+  updated?: string;
+};
+
+/** Fără proprietăți, arată întrebările paginii /la-distanta. */
+export function RemoteFaq({
+  title = <>Bine de știut <em>când ești în altă țară</em></>,
+  faqs = remoteFaqs,
+  sources = remoteSources,
+  updated,
+}: FaqProps) {
   return (
     <div className="container ab-narrow">
-      <Title label="Întrebări">
-        Bine de știut <em>când ești în altă țară</em>
-      </Title>
+      <Title label="Întrebări">{title}</Title>
       <div className="faq-lines">
-        {remoteFaqs.map((f, i) => (
+        {faqs.map((f, i) => (
           <details key={f.q} open={i === 0}>
             <summary>{f.q}</summary>
             <p>{f.a}</p>
           </details>
         ))}
       </div>
-      <p className="ld-note">{remoteNote}</p>
+      <p className="ld-note">{remoteNote}{updated && ` Verificat în ${updated}.`}</p>
       <p className="ld-note">
         Surse:{" "}
-        {remoteSources.map((s, i) => (
+        {sources.map((s, i) => (
           <span key={s.href}>
             {i > 0 && "; "}
             <a href={s.href} target="_blank" rel="noreferrer">{s.label}</a>

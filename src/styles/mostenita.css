@@ -1,0 +1,104 @@
+/* Pagina /casa-mostenita. Se sprijină pe distanta.css (.ld) și pe .ab din globals.css. */
+.cm [id] {
+  scroll-margin-top: 40px;
+}
+.cm-nowrap {
+  white-space: nowrap;
+}
+
+/* Cele trei situații, peste marginea antetului */
+.cm-doors,
+.cm-sort {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: #fff;
+  border-top: 3px solid var(--accent);
+}
+.cm-doors {
+  margin-top: -78px;
+  box-shadow: var(--shadow-lg);
+}
+.cm-doors a {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: clamp(24px, 3vw, 38px);
+  color: var(--ink);
+}
+.cm-doors a + a,
+.cm-sort > div + div {
+  border-left: 1px solid var(--line);
+}
+.cm-doors a:hover {
+  background: var(--cream);
+}
+.cm-doors strong {
+  color: #111;
+  font-size: clamp(1.5rem, 2.4vw, 1.9rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+.cm-doors span {
+  font-size: 1.1rem;
+}
+.cm-doors em {
+  margin-top: auto;
+  padding-top: 8px;
+  color: var(--accent-dark);
+  font-size: 1.1rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Termenele */
+.ab-stats.cm-terms {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 48px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  box-shadow: none;
+}
+.ld-note.cm-under {
+  margin-top: 16px;
+}
+
+/* Ce păstrezi, ce dai, ce lași */
+.cm-sort {
+  margin-top: 56px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+}
+.cm-sort > div {
+  padding: clamp(24px, 3vw, 40px);
+}
+.cm-sort > div:first-child {
+  background: var(--cream);
+}
+.cm-sort p {
+  margin: 6px 0 16px;
+  color: var(--muted);
+}
+.cm-sort ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cm-sort li {
+  padding: 11px 0;
+  border-top: 1px solid var(--cream-dark);
+  font-size: 1.15rem;
+}
+@media (max-width: 760px) {
+  .ab-stats.cm-terms,
+  .cm-doors,
+  .cm-sort {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ab-stats.cm-terms li + li,
+  .cm-doors a + a,
+  .cm-sort > div + div {
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+}
