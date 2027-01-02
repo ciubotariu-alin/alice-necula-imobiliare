@@ -89,6 +89,10 @@ export default async function ProprietariPage() {
               <Link href="/vand-si-cumpar" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
                 ce faci întâi
               </Link>
+              . Ai încercat deja? Vezi{" "}
+              <Link href="/am-incercat-deja" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
+                cum reluăm vânzarea
+              </Link>
               .
             </p>
           </div>

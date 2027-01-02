@@ -1,0 +1,112 @@
+/* Pagina /am-incercat-deja. Se sprijină pe distanta.css (.ld) și pe .ab din globals.css. */
+.ai [id] {
+  scroll-margin-top: 40px;
+}
+.ai-report {
+  margin-top: -78px;
+  background: #fff;
+  border-top: 3px solid var(--accent);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Cei cinci pași, în ordine */
+.ai-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 28px;
+  margin: 44px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: pas;
+}
+.ai-steps li {
+  padding-top: 14px;
+  border-top: 2px solid var(--accent);
+  counter-increment: pas;
+}
+.ai-steps li::before {
+  content: counter(pas);
+  color: var(--accent);
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+.ai-steps p {
+  margin: 0;
+}
+
+/* Ce au spus cumpărătorii */
+.ai-report {
+  position: relative;
+  width: 100%;
+  border-collapse: collapse;
+}
+.ai-report caption {
+  caption-side: bottom;
+  padding: 14px 0 0;
+  color: var(--muted);
+  text-align: left;
+}
+.ai-report th,
+.ai-report td {
+  padding: 18px clamp(14px, 2.2vw, 30px);
+  text-align: left;
+  vertical-align: top;
+  font-size: 1.15rem;
+}
+.ai-report thead th {
+  padding-top: 26px;
+  color: #111;
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  font-weight: 400;
+}
+.ai-report tbody tr {
+  border-top: 1px solid var(--line);
+}
+.ai-report tbody th {
+  color: var(--accent-dark);
+  font-weight: 400;
+}
+.ai-report tr > :nth-child(3) {
+  background: var(--cream);
+}
+@media (max-width: 1000px) {
+  .ai-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .ai-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ai-report,
+  .ai-report caption,
+  .ai-report tbody,
+  .ai-report tr,
+  .ai-report tbody th,
+  .ai-report td {
+    display: block;
+  }
+  .ai-report thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .ai-report caption {
+    padding: 16px 14px 0;
+  }
+  .ai-report tbody th {
+    padding-bottom: 6px;
+    font-size: 1.35rem;
+  }
+  .ai-report td {
+    padding-block: 10px;
+  }
+  .ai-report td::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+}

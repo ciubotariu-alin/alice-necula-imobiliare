@@ -32,6 +32,7 @@ export default function FaqPage() {
               Locuiești în altă țară? Vezi <Link href="/la-distanta" style={{ textDecoration: "underline" }}>cum vinzi o locuință din București de la distanță</Link>.
               Ai moștenit o casă? Vezi <Link href="/casa-mostenita" style={{ textDecoration: "underline" }}>cum se vinde o casă moștenită</Link>.
               Vinzi ca să cumperi alta? Vezi <Link href="/vand-si-cumpar" style={{ textDecoration: "underline" }}>ce faci întâi</Link>.
+              Ai încercat deja să vinzi? Vezi <Link href="/am-incercat-deja" style={{ textDecoration: "underline" }}>cum reluăm vânzarea</Link>.
             </p>
             <p className="lead">Ai altă întrebare?</p>
             <Link href="/contact" className="btn btn-primary">Scrie-mi</Link>

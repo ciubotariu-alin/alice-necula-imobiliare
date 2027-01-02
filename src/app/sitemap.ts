@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/la-distanta", priority: 0.8, freq: "monthly" },
     { path: "/casa-mostenita", priority: 0.8, freq: "monthly" },
     { path: "/vand-si-cumpar", priority: 0.8, freq: "monthly" },
+    { path: "/am-incercat-deja", priority: 0.8, freq: "monthly" },
     { path: "/povestile-clientilor", priority: 0.7, freq: "monthly" },
     // Studiul de caz intră în sitemap abia când are toate datele reale.
     ...(storyIsDraft
