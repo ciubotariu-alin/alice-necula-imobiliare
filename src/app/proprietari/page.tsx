@@ -85,6 +85,10 @@ export default async function ProprietariPage() {
               <Link href="/casa-mostenita" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
                 cum se vinde o casă moștenită
               </Link>
+              . Vinzi ca să cumperi alta? Vezi{" "}
+              <Link href="/vand-si-cumpar" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
+                ce faci întâi
+              </Link>
               .
             </p>
           </div>
