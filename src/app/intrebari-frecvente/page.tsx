@@ -28,6 +28,9 @@ export default function FaqPage() {
             ))}
           </div>
           <div className="faq-more">
+            <p className="lead">
+              Locuiești în altă țară? Vezi <Link href="/la-distanta" style={{ textDecoration: "underline" }}>cum vinzi o locuință din București de la distanță</Link>.
+            </p>
             <p className="lead">Ai altă întrebare?</p>
             <Link href="/contact" className="btn btn-primary">Scrie-mi</Link>
           </div>

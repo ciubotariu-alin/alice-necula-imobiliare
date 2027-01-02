@@ -76,6 +76,13 @@ export default async function ProprietariPage() {
             <Link href="/experienta-de-vanzare" className="btn btn-primary">
               Vezi experiența clientului
             </Link>
+            <p style={{ margin: "24px 0 0", fontSize: "1.15rem" }}>
+              Locuiești în altă țară? Vezi{" "}
+              <Link href="/la-distanta" style={{ color: "var(--accent-dark)", textDecoration: "underline", textUnderlineOffset: 3 }}>
+                cum vinzi o locuință din București din străinătate
+              </Link>
+              .
+            </p>
           </div>
         </div>
       </section>
