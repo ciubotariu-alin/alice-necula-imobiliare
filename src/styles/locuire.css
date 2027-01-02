@@ -1,0 +1,74 @@
+/* Pagina /locuiesc-in-casa. Se sprijină pe distanta.css (.ld) și pe .ab din globals.css. */
+.lc #timp {
+  scroll-margin-top: 40px;
+}
+.lc-week {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: -78px 0 0;
+  padding: 0;
+  list-style: none;
+  background: #fff;
+  border-top: 3px solid var(--accent);
+  box-shadow: var(--shadow-lg);
+}
+.lc-week li {
+  min-height: 190px;
+  padding: 24px clamp(16px, 2vw, 26px);
+}
+.lc-week li + li {
+  border-left: 1px solid var(--line);
+}
+.lc-week .on {
+  background: var(--accent-dark);
+  color: #fff;
+}
+.ab .lc-week h2 {
+  margin: 0 0 12px;
+  font-size: 1.5rem;
+}
+.ab .lc-week .on h2 {
+  color: #fff;
+}
+.lc-week strong {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+.lc-week strong span {
+  white-space: nowrap;
+}
+.lc-week p {
+  margin: 0;
+}
+.lc-week li:not(.on) p {
+  color: var(--muted);
+}
+
+@media (max-width: 860px) {
+  .lc-week {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lc-week li {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 0 16px;
+    align-items: baseline;
+    min-height: 0;
+    padding: 14px 20px;
+  }
+  .lc-week li + li {
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+  .ab .lc-week h2,
+  .lc-week strong {
+    margin: 0;
+  }
+  .lc-week strong + p {
+    grid-column: 2;
+  }
+}
