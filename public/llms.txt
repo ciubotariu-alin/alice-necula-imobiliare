@@ -26,6 +26,7 @@ Băneasa, Domenii, Bucureștii Noi, Aviației, Herăstrău, Pipera
 - Vânzarea unei case sau a unui apartament moștenit în București (succesiune, acte, impozit, mai mulți moștenitori): https://www.alicenecula.ro/casa-mostenita
 - Vânzarea unui apartament ca să cumperi altul în București (ce faci întâi, avans, credit, termene, calculator): https://www.alicenecula.ro/vand-si-cumpar
 - Reluarea vânzării unei locuințe care nu s-a vândut, singur sau cu alte agenții (preț, anunțuri vechi, vizite, feedback, comision): https://www.alicenecula.ro/am-incercat-deja
+- Vânzarea casei în care proprietarul încă locuiește sau nu are timp de vânzare (vizite, pregătire, predare): https://www.alicenecula.ro/locuiesc-in-casa
 - Portofoliu (proprietăți listate și vândute): https://www.alicenecula.ro/portofoliu
 - Blog „Amarant & cuișoare": https://www.alicenecula.ro/blog
 - Contact: https://www.alicenecula.ro/contact

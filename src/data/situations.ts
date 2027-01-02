@@ -61,12 +61,15 @@ export const situations: Situation[] = [
   {
     id: "locuiesc",
     quote: "Încă locuiesc în casa pe care o vând.",
-    first: "Alegem zilele și orele care nu îți dau programul peste cap.",
+    first: "Grupăm vizitele în câteva ore pe săptămână.",
+    href: "/locuiesc-in-casa",
+    cta: "Cum vinzi casa în care locuiești",
   },
   {
     id: "timp",
     quote: "Nu am timp să mă ocup.",
     first: "Stabilim cum și când te pot întreba.",
+    href: "/locuiesc-in-casa#timp",
   },
   {
     id: "teren",
@@ -80,7 +83,8 @@ export const situations: Situation[] = [
   },
 ];
 
-export const withPage = situations.filter((s) => s.href);
+/** Câte o situație pentru fiecare pagină; cele cu # duc la o secțiune a alteia. */
+export const withPage = situations.filter((s) => s.href && !s.href.includes("#"));
 
 export const groups = [
   { title: "Casa și actele", text: "Când casa vine cu o poveste sau cu hârtii de lămurit.", ids: ["mostenire", "teren"] },
@@ -120,7 +124,7 @@ export const constant: Item[] = [
 export const combos: Item[] = [
   { title: "Moștenire și străinătate", text: "Începem cu notarul, ca să rezolvăm odată succesiunea și procura." },
   { title: "Cumperi, dar ai încercat deja", text: "Aflăm de ce nu s-a vândut, apoi refacem calendarul mutării." },
-  { title: "Locuiești în casă și vrei discreție", text: "Vizite puține, programate din timp, fără numele tău în anunț." },
+  { title: "Locuiești în casă și vrei discreție", text: "Vizite programate din timp, cu cumpărători calificați, fără numele tău în anunț." },
 ];
 
 export const situationsFaqs = [
